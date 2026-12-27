@@ -1,20 +1,20 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_CN.xml"
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.cn/tv/CCTV-1.png" group-title="央视",CCTV-1 综合
-http://39.165.39.49:19901/tsfile/live/1001_1.m3u8
-#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.cn/tv/CCTV-1.png" group-title="央视",CCTV-1 综合
 http://39.165.150.207:19901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://live.fanmingming.cn/tv/CCTV-2.png" group-title="央视",CCTV-2 财经
-http://120.70.60.179:9901/tsfile/live/1014_1.m3u8
+#EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://live.fanmingming.cn/tv/CCTV-1.png" group-title="央视",CCTV-1 综合
+http://39.165.39.49:19901/tsfile/live/1001_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://live.fanmingming.cn/tv/CCTV-2.png" group-title="央视",CCTV-2 财经
 http://39.165.39.49:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://live.fanmingming.cn/tv/CCTV-2.png" group-title="央视",CCTV-2 财经
+http://120.70.60.179:9901/tsfile/live/1014_1.m3u8
+#EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://live.fanmingming.cn/tv/CCTV-3.png" group-title="央视",CCTV-3 综艺
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0003_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://live.fanmingming.cn/tv/CCTV-3.png" group-title="央视",CCTV-3 综艺
 http://39.165.39.49:19901/tsfile/live/1003_1.m3u8
-#EXTINF:-1 tvg-name="CCTV-3 综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央视",CCTV-3 综艺
-http://63.141.239.226:81/live/cctv3md.m3u8?tm=1798388671&key=200c1ba9245485317bb811ceb9dc9e4d
-#EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4.png" group-title="央视",CCTV-4 中文国际
-http://221.14.142.118:9003/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4.png" group-title="央视",CCTV-4 中文国际
 http://120.198.95.220:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="CCTV-4 中文国际" tvg-logo="https://live.fanmingming.cn/tv/CCTV-4.png" group-title="央视",CCTV-4 中文国际
+http://221.14.142.118:9003/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://live.fanmingming.cn/tv/CCTV-5.png" group-title="央视",CCTV-5 体育
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0005_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育" tvg-logo="https://live.fanmingming.cn/tv/CCTV-5.png" group-title="央视",CCTV-5 体育
@@ -24,131 +24,137 @@ http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://live.fanmingming.cn/tv/CCTV-6.png" group-title="央视",CCTV-6 电影
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-6 电影" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="央视",CCTV-6 电影
-http://192.187.115.106:81/live/cctv6md.m3u8?tm=1798388671&key=d75c48f88f486043faaecade3374325f
-#EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://live.fanmingming.cn/tv/CCTV-7.png" group-title="央视",CCTV-7 国防军事
-http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8
+http://192.187.115.106:81/live/cctv6md.m3u8?tm=1798390446&key=f7d7e78fc5d31a2b252ed002de7ec31d
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://live.fanmingming.cn/tv/CCTV-7.png" group-title="央视",CCTV-7 国防军事
 http://39.165.39.49:19901/tsfile/live/1007_1.m3u8
+#EXTINF:-1 tvg-name="CCTV-7 国防军事" tvg-logo="https://live.fanmingming.cn/tv/CCTV-7.png" group-title="央视",CCTV-7 国防军事
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-8K 超高清" tvg-logo="https://live.fanmingming.cn/tv/CCTV-8K.png" group-title="央视",CCTV-8K 超高清
-http://107.150.52.50:82/live/cctv8k.m3u8?jsbt=1798388663&jsbk=8a06bcda1ebb5238f2d835fd13e74d54&from=zbdq7
-#EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://i.imgur.com/GyHaZ8X.png" group-title="央视",CCTV-8 电视剧
-http://192.187.115.106:81/live/cctv8md.m3u8?tm=1798388672&key=8cb6d3fe7f7478365b4d117f5058a6fc
+http://198.204.240.250:82/live/cctv8k.m3u8?jsbt=1798390436&jsbk=314184ef2063a781cd097398107ac95f&from=zbdq7
+#EXTINF:-1 tvg-name="CCTV-8 电视剧" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="央视",CCTV-8 电视剧
+http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1798390446&jsbk=1855713a2d12355aaa99f4e6bac46459&from=cdnwh89
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://live.fanmingming.cn/tv/CCTV-9.png" group-title="央视",CCTV-9 纪录
 http://39.165.39.49:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-9 纪录" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="央视",CCTV-9 纪录
-http://74.91.26.218:81/live/cctv9md.m3u8?tm=1798388672&key=38b5610cc1c05b059befc4adad22141c
+http://142.54.168.234:88/applive/cctv9.m3u8?u=216.167.120.98&t=1798390447&k=24a4b7411ecbf72829936a996675c4e1&a=zbdq6
 #EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://live.fanmingming.cn/tv/CCTV-10.png" group-title="央视",CCTV-10 科教
 http://120.198.95.220:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://live.fanmingming.cn/tv/CCTV-10.png" group-title="央视",CCTV-10 科教
-http://107.150.60.122:88/applive/cctv10.m3u8?u=216.167.120.98&t=1798388663&k=e1006ab93a2be97268832c8d6e18b4be&a=zbdq6
-#EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://live.fanmingming.cn/tv/CCTV-11.png" group-title="央视",CCTV-11 戏曲
-http://120.198.95.220:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="CCTV-10 科教" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="央视",CCTV-10 科教
+http://63.141.239.226:81/live/cctv10md.m3u8?tm=1798390447&key=2ca19120e1eaa78f5d0edbb76762a6a3
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://live.fanmingming.cn/tv/CCTV-11.png" group-title="央视",CCTV-11 戏曲
 http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-11 戏曲" tvg-logo="https://live.fanmingming.cn/tv/CCTV-11.png" group-title="央视",CCTV-11 戏曲
+http://120.198.95.220:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://live.fanmingming.cn/tv/CCTV-12.png" group-title="央视",CCTV-12 社会与法
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0012_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-12 社会与法" tvg-logo="https://live.fanmingming.cn/tv/CCTV-12.png" group-title="央视",CCTV-12 社会与法
-http://192.151.159.122:82/live/cctv12.m3u8?jsbt=1798388662&jsbk=b142394c685e0d2763d2d2f837047d6d&from=zbdq7
+http://192.151.159.122:82/live/cctv12.m3u8?jsbt=1798390436&jsbk=dabdabb2ef217ff83e3441246ab36e6d&from=zbdq7
 #EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://live.fanmingming.cn/tv/CCTV-13.png" group-title="央视",CCTV-13 新闻
 http://120.198.95.220:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://live.fanmingming.cn/tv/CCTV-13.png" group-title="央视",CCTV-13 新闻
-http://142.54.168.234:88/applive/cctv13.m3u8?u=216.167.120.98&t=1798388663&k=0dae77aca3f591ed4ebbe9291d75d40c&a=zbdq6
+#EXTINF:-1 tvg-name="CCTV-13 新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="央视",CCTV-13 新闻
+http://142.54.162.26:82/live/cctv13md.m3u8?jsbt=1798390447&jsbk=4f3354a79d64844d91db615b1531ea54
 #EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://live.fanmingming.cn/tv/CCTV-14.png" group-title="央视",CCTV-14 少儿
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0014_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-14 少儿" tvg-logo="https://live.fanmingming.cn/tv/CCTV-14.png" group-title="央视",CCTV-14 少儿
 http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://live.fanmingming.cn/tv/CCTV-15.png" group-title="央视",CCTV-15 音乐
 http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://live.fanmingming.cn/tv/CCTV-15.png" group-title="央视",CCTV-15 音乐
-http://142.54.168.234:88/applive/cctv15.m3u8?u=216.167.120.98&t=1798388663&k=5cd923242c3c5f960860e39cfefca21b&a=zbdq6
+#EXTINF:-1 tvg-name="CCTV-15 音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="央视",CCTV-15 音乐
+http://204.12.241.18:82/live/cctv15md.m3u8?jsbt=1798390448&jsbk=7ac70979151981cbd27a53648c9a84cb&from=cdnwh90
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" tvg-logo="https://live.fanmingming.cn/tv/CCTV-16.png" group-title="央视",CCTV-16 奥林匹克
-http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1798388663&jsbk=3f88fffef24ebb934176a70bf5146eeb&from=zbdq6
+http://192.187.98.98:82/live/cctv16md.m3u8?jsbt=1798390436&jsbk=8b83fddd809a131a9be60dfb9756b0d5
 #EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-logo="https://live.fanmingming.cn/tv/CCTV-17.png" group-title="央视",CCTV-17 农业农村
 http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-17 农业农村" tvg-logo="https://live.fanmingming.cn/tv/CCTV-17.png" group-title="央视",CCTV-17 农业农村
-http://107.150.60.122:88/applive/cctv17.m3u8?u=216.167.120.98&t=1798388663&k=da9b6a76bf99ad49b4db4c8d18a9720a&a=zbdq6
+http://107.150.60.122:88/applive/cctv17.m3u8?u=216.167.120.98&t=1798390436&k=cc9991dd6776c18b95fe662ec675735d&a=zbdq6
 #EXTINF:-1 tvg-name="CCTV04" tvg-logo="https://live.fanmingming.cn/tv/CCTV-04.png" group-title="央视",CCTV04
-http://204.12.242.162:82/live/cctv4.m3u8?jsbt=1798388662&jsbk=325bd7367b4a4204a25e771f521293c8&from=zbdq4
+http://204.12.242.162:82/live/cctv4.m3u8?jsbt=1798390436&jsbk=f0c3132dea9afae2a120cad543d59906&from=zbdq4
 #EXTINF:-1 tvg-name="CCTV08" tvg-logo="https://live.fanmingming.cn/tv/CCTV-08.png" group-title="央视",CCTV08
-http://142.54.168.234:88/applive/cctv8.m3u8?u=216.167.120.98&t=1798388663&k=cea2075e6166fada6cc425c46b484d96&a=zbdq6
+http://107.150.60.122:88/applive/cctv8.m3u8?u=216.167.120.98&t=1798390436&k=67bbf149994dcd389d9725674b10f622&a=zbdq6
 #EXTINF:-1 tvg-name="CCTV-Billiards" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Billiards.png" group-title="央视",CCTV-Billiards
-http://69.30.242.162:82/live/ystq.m3u8?jsbt=1798388663&jsbk=2164deb5a04b19cb44e1813af3d9db95
+http://69.30.242.162:82/live/ystq.m3u8?jsbt=1798390436&jsbk=9359a0752ad4706ea5ddf8103d82c179
 #EXTINF:-1 tvg-name="CCTV-CultureofQuality" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Culture.png" group-title="央视",CCTV-CultureofQuality
-http://74.91.20.250:82/live/ysjp.m3u8?jsbt=1798388663&jsbk=a6cf612a900024ff2b74b4a8e797fffa
+http://74.91.20.250:82/live/ysjp.m3u8?jsbt=1798390436&jsbk=fb2f2aef3414345f3baaa23d13f86e49
 #EXTINF:-1 tvg-name="CCTV-Golf&Tennis" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Golf.png" group-title="央视",CCTV-Golf&Tennis
-http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1798388663&jsbk=9519ff3f90ccb7ffa9f578f801b75f72
+http://204.12.234.154:88/applive/106.m3u8?u=120.228.116.122&t=1798390436&k=97996210ab27ba65bbf7695d9db63668&a=zjstream1
 #EXTINF:-1 tvg-name="CCTV-Health" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Health.png" group-title="央视",CCTV-Health
-http://198.204.233.138:82/live/wsjk.m3u8?jsbt=1798388663&jsbk=a872877ed5724763b3df1c3406bbe1bf
+http://198.204.233.138:82/live/wsjk.m3u8?jsbt=1798390436&jsbk=0d6c8de7456850722909f0def25fc3f2
 #EXTINF:-1 tvg-name="CCTV-NostalgiaTheater" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Nostalgia.png" group-title="央视",CCTV-NostalgiaTheater
-http://69.30.242.162:82/live/hjjc.m3u8?jsbt=1798388663&jsbk=d71d59a79f567d43ceef88f7dabda15e
+http://74.91.16.250:82/live/hjjc.m3u8?jsbt=1798390436&jsbk=ea314e6af3ad8471b012c49308013c8b
 #EXTINF:-1 tvg-name="CCTV-StormFootball" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Storm.png" group-title="央视",CCTV-StormFootball
-http://173.208.128.194:82/live/fyzq.m3u8?jsbt=1798388663&jsbk=0f79281634f1e67d0e7e704a7209f1c7
+http://69.30.242.162:82/live/fyzq.m3u8?jsbt=1798390436&jsbk=cf12892f4b5d0a3f47fa7c6b942b187f
 #EXTINF:-1 tvg-name="CCTV-StormMusic" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Storm.png" group-title="央视",CCTV-StormMusic
-http://173.208.212.130:82/live/fyyy.m3u8?jsbt=1798388663&jsbk=b0d1862d7de939856faf0d25ba00fa71
+http://74.91.16.250:82/live/fyyy.m3u8?jsbt=1798390436&jsbk=84bbd050e6c8a362d48cb29babb66c48
 #EXTINF:-1 tvg-name="CCTV-StormTheater" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Storm.png" group-title="央视",CCTV-StormTheater
-http://69.30.238.178:82/live/fyjc.m3u8?jsbt=1798388663&jsbk=73558e041c16cc3d195ef86b4a132d55
+http://107.150.55.138:82/live/fyjc.m3u8?jsbt=1798390436&jsbk=d2bac647cca77cbd4436e8578c7345a8
 #EXTINF:-1 tvg-name="CCTV-TheFirstTheater" tvg-logo="https://live.fanmingming.cn/tv/CCTV-The.png" group-title="央视",CCTV-TheFirstTheater
-http://69.30.238.178:82/live/dyjc.m3u8?jsbt=1798388663&jsbk=3ca38e63863b2ecddefc9a1315a6bd2c
+http://107.150.55.138:82/live/dyjc.m3u8?jsbt=1798390436&jsbk=35a9b71596de292995464ef39c2e37a1
 #EXTINF:-1 tvg-name="CCTV-Weapon&Technology" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Weapon.png" group-title="央视",CCTV-Weapon&Technology
-http://69.30.211.138:82/live/gfjs.m3u8?jsbt=1798388663&jsbk=4f42a5a0a2757e9ab4b3117311f3245d
+http://69.197.181.106:82/live/gfjs.m3u8?jsbt=1798390436&jsbk=1cac0a26bc072ac2c6ceae77c10ad8ba
 #EXTINF:-1 tvg-name="CCTV-Women'sFashionSD" tvg-logo="https://live.fanmingming.cn/tv/CCTV-Women's.png" group-title="央视",CCTV-Women'sFashionSD
-http://69.30.254.58:82/live/nxss.m3u8?jsbt=1798388663&jsbk=2a69d9cbf00372cd15f1c267a6741041
+http://69.197.181.106:82/live/nxss.m3u8?jsbt=1798390436&jsbk=051a0169283155f20e4805bb7c6ca62a
 #EXTINF:-1 tvg-name="CCTV-WorldGeography" tvg-logo="https://live.fanmingming.cn/tv/CCTV-World.png" group-title="央视",CCTV-WorldGeography
-http://69.30.254.58:82/live/sjdl.m3u8?jsbt=1798388663&jsbk=89b656512986241c7f3b1ecf24a034f8
+http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1798390436&jsbk=c73b2c8df0e2eedbe7db56907933443a
 #EXTINF:-1 tvg-name="CCTV卫生健康" tvg-logo="https://live.fanmingming.cn/tv/CCTV卫生健康.png" group-title="央视",CCTV卫生健康
-http://107.150.39.250:82/live/wsjk.m3u8?jsbt=1798388663&jsbk=f724073c5bd672fec92a8ba7946a2994&from=cdnwh89
+http://198.204.233.138:82/live/wsjk.m3u8?jsbt=1798390436&jsbk=0d6c8de7456850722909f0def25fc3f2&from=cdnwh89
 #EXTINF:-1 tvg-name="CCTV央视文化精品" tvg-logo="https://live.fanmingming.cn/tv/CCTV央视文化精品.png" group-title="央视",CCTV央视文化精品
-http://107.150.39.250:82/live/ysjp.m3u8?jsbt=1798388663&jsbk=4036b4503506214dbc953354295e7502&from=cdnwh89
+http://74.91.20.250:82/live/ysjp.m3u8?jsbt=1798390436&jsbk=fb2f2aef3414345f3baaa23d13f86e49&from=cdnwh89
 #EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://live.fanmingming.cn/tv/CCTV电视指南.png" group-title="央视",CCTV电视指南
-http://204.12.207.154:82/live/dszn.m3u8?jsbt=1798388663&jsbk=d919e6ded2a0b65d61873851f0e5442d
+http://198.204.230.114:82/live/dszn.m3u8?jsbt=1798390436&jsbk=c3ac26794346c24827a6e9621d5fa904&from=zbdq6
 #EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://live.fanmingming.cn/tv/CCTV风云足球.png" group-title="央视",CCTV风云足球
-http://142.54.178.42:88/applive/fyzq.m3u8?u=216.167.120.98&t=1798388663&k=bcc48de97bdf82710ce0f0eb228bb147&a=cdnwh89
+http://69.30.242.162:82/live/fyzq.m3u8?jsbt=1798390436&jsbk=cf12892f4b5d0a3f47fa7c6b942b187f&from=cdnwh89
 #EXTINF:-1 tvg-name="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="央视",CGTN法语
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN纪录.png" group-title="央视",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 #EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://live.fanmingming.cn/tv/CGTN英语.png" group-title="央视",CGTN英语
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://live.fanmingming.cn/tv/CGTN英语.png" group-title="央视",CGTN英语
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 tvg-name="CGTN英语" tvg-logo="https://live.fanmingming.cn/tv/CGTN英语.png" group-title="央视",CGTN英语
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-name="CGTN记录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" group-title="央视",CGTN记录
 https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="央视",CETV-1
-http://69.197.146.146:82/live/cetv1.m3u8?jsbt=1798388674&jsbk=5c66d86b982a315bf8c0873c9878b19b&from=zbdq4
+http://69.197.146.146:82/live/cetv1.m3u8?jsbt=1798390448&jsbk=718d299f53b5c8020c1b5c2a98ee89ac
 #EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/东方卫视4K.png" group-title="4K超高清",东方卫视4K
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-name="南国都市4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/南国都市4K.png" group-title="4K超高清",南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 #EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江苏卫视4K.png" group-title="4K超高清",江苏卫视4K
-https://litchi-play-encrypted.jstv.com/4klive/jsws4kpro.m3u8?txSecret=56a2792a91e507b445a28202f6c3c91c&txTime=6B313BC8
+https://litchi-play-encrypted.jstv.com/4klive/jsws4kpro.m3u8?txSecret=f6d77428dffb8332054f5429d66e167d&txTime=6B3142B6
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/黑龙江卫视.png" group-title="4K超高清",黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 #EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://www.xn--rgv465a.top/tvlogo/兵器科技.png" group-title="央视付费",兵器科技
-http://63.141.224.162:82/live/gfjs.m3u8?jsbt=1798388676&jsbk=7eb58e0883830d84f2927f8b5cf6ac65&from=zbdq5
+http://69.197.181.106:88/applive/gfjs.m3u8?u=216.167.120.98&t=1798390451&k=ed6965d62c951327671fd32e44c56f8e&a=zbdq5
 #EXTINF:-1 tvg-name="央视台球" tvg-logo="https://www.xn--rgv465a.top/tvlogo/央视台球.png" group-title="央视付费",央视台球
-http://199.168.97.90:88/applive/ystq.m3u8?u=216.167.120.98&t=1798388675&k=39c31b5bb977fc1e8dcd97292ad2f259&a=zbdq5
+http://199.168.97.90:88/applive/ystq.m3u8?u=216.167.120.98&t=1798390449&k=ccc62329d8589edd28d4acd7804c3dec&a=zbdq5
 #EXTINF:-1 tvg-name="女性时尚" tvg-logo="https://www.xn--rgv465a.top/tvlogo/女性时尚.png" group-title="央视付费",女性时尚
-http://69.197.181.106:88/applive/nxss.m3u8?u=216.167.120.98&t=1798388676&k=d400c3d7fd09489b7421a8be07981953&a=zbdq5
+http://69.197.181.106:88/applive/nxss.m3u8?u=216.167.120.98&t=1798390450&k=f235826e32efa006fab53f7c396462fa&a=zbdq5
+#EXTINF:-1 tvg-name="怀旧剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png" group-title="央视付费",怀旧剧场
+http://69.197.146.2:88/applive/hjjc.m3u8?u=216.167.120.98&t=1798390450&k=a8945c9a01384bd2f21ba8b873d259fd&a=zbdq5
 #EXTINF:-1 tvg-name="文化精品" tvg-logo="https://www.xn--rgv465a.top/tvlogo/文化精品.png" group-title="央视付费",文化精品
-http://74.91.20.250:82/live/ysjp.m3u8?jsbt=1798388675&jsbk=3c2de50bb3a630c201a3a05ac8ec853f&from=zbdq5
+http://74.91.20.250:82/live/ysjp.m3u8?jsbt=1798390449&jsbk=dc9af62ada2f6e8518827be891d210cc&from=zbdq5
 #EXTINF:-1 tvg-name="电视指南" tvg-logo="https://www.xn--rgv465a.top/tvlogo/电视指南.png" group-title="央视付费",电视指南
-http://198.204.230.114:82/live/dszn.m3u8?jsbt=1798388676&jsbk=ac4c3e096dabbdac8f3a9bdc820a46bc&from=zbdq5
+http://198.204.230.114:82/live/dszn.m3u8?jsbt=1798390450&jsbk=95addb9af7096a70203132933331072d&from=zbdq5
+#EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/第一剧场.png" group-title="央视付费",第一剧场
+http://69.197.146.2:88/applive/dyjc.m3u8?u=216.167.120.98&t=1798390449&k=d7022dc8c561b37229c9bcaf886a0b21&a=zbdq5
+#EXTINF:-1 tvg-name="风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="央视付费",风云剧场
+http://107.150.55.138:88/applive/fyjc.m3u8?u=216.167.120.98&t=1798390449&k=131fd10a3ad592d64b5df8299aa07fa1&a=cdnwh89
 #EXTINF:-1 tvg-name="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="央视付费",风云音乐
-http://173.208.234.146:82/live/mkt.m3u8?jsbt=1798388676&jsbk=3d850ecd799af97b0ecc69b005154954&app=tvzb0005
+http://74.91.16.250:82/live/fyyy.m3u8?jsbt=1798390449&jsbk=1675dcec7994be1948493e58b6c7ce0f&from=zbdq5
 #EXTINF:-1 tvg-name="三沙卫视" tvg-logo="https://live.fanmingming.cn/tv/三沙卫视.png" group-title="卫视",三沙卫视
-http://204.12.242.162:82/live/ssws.m3u8?jsbt=1798388663&jsbk=91ac1d187c977e835f8cc8931d3b372a&from=zbdq6
+http://69.30.196.146:82/live/ssws.m3u8?jsbt=1798390436&jsbk=ce9effa014a71ef4945cc5d5380c4e40&from=zbdq6
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://live.fanmingming.cn/tv/东南卫视.png" group-title="卫视",东南卫视
 http://39.165.39.49:19901/tsfile/live/1149_1.m3u8
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="卫视",东南卫视
-http://198.204.240.250:82/live/dnws.m3u8?jsbt=1798388676&jsbk=f69f863c9b81753f5ee62bdb24c9ca48&from=zbdq6
+http://198.204.240.250:82/live/dnws.m3u8?jsbt=1798390450&jsbk=fb0ddbd336bca824df4649adf8cd32bc&from=zbdq6
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视",东方卫视
 http://39.165.39.49:19901/tsfile/live/1128_1.m3u8
-#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="卫视",东方卫视
-http://142.54.179.26:88/applive/dfws.m3u8?u=216.167.120.98&t=1798388676&k=734aecf9404b9b3d279ced37af051ad9&a=zbdq6
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png" group-title="卫视",东方卫视
+http://208.110.86.66:82/live/dfws.m3u8?jsbt=1798390436&jsbk=cfa4f4358a1f6f02205f99a0355c2200
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://live.fanmingming.cn/tv/云南卫视.png" group-title="卫视",云南卫视
 http://120.198.95.220:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://live.fanmingming.cn/tv/云南卫视.png" group-title="卫视",云南卫视
-http://192.187.126.162:82/live/ynws.m3u8?jsbt=1798388663&jsbk=6026739e87cd8598b86d51ed0f43186c&from=zbdq7
+http://192.187.126.162:82/live/ynws.m3u8?jsbt=1798390436&jsbk=1c31eea5d8d5525d3f4164d96d656131&from=zbdq7
 #EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://218.13.170.98:9901/tsfile/live/0115_1.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.cn/tv/兵团卫视.png" group-title="卫视",兵团卫视
@@ -156,43 +162,43 @@ http://183.11.239.36:808/hls/7/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
-http://69.30.211.138:82/live/nmgws.m3u8?jsbt=1798388677&jsbk=f4fbfcb1d510163fb788656bef722c19&from=zbdq6
+http://173.208.190.226:88/applive/nmgws.m3u8?u=216.167.120.98&t=1798390451&k=35c27e1a3ea08657a3689bc6d065c7d1&a=zbdq6
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://live.fanmingming.cn/tv/农林卫视.png" group-title="卫视",农林卫视
 http://222.90.21.30:9901/hls/66/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视",北京卫视
-http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视",北京卫视
 http://120.198.95.220:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="卫视",北京卫视
+http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.cn/tv/厦门卫视.png" group-title="卫视",厦门卫视
-http://173.208.190.226:88/applive/xmws.m3u8?u=216.167.120.98&t=1798388663&k=5e84c9f997ebb785e678276731fed836&a=zbdq7
+http://204.12.234.154:88/applive/yss.m3u8?u=120.228.116.122&t=1798390436&k=d702db0d52a953dbbb61e2b62d956ed1&a=tvzb0007
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.cn/tv/吉林卫视.png" group-title="卫视",吉林卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0116_1.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="卫视",吉林卫视
-http://69.197.135.170:82/live/jlws.m3u8?jsbt=1798388677&jsbk=58d009958f44e592404428e86cd3049d&from=zbdq5
+http://69.197.135.170:82/live/jlws.m3u8?jsbt=1798390451&jsbk=83fced6f488e189ac3a8578c7cc0a36a&from=zbdq5
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://live.fanmingming.cn/tv/四川卫视.png" group-title="卫视",四川卫视
 https://www.catvod.com/backup.m3u8
 #EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.cn/tv/大湾区卫视.png" group-title="卫视",大湾区卫视
-http://107.150.42.114:82/live/nfws.m3u8?jsbt=1798388663&jsbk=2fbd9b1114e48fef4d6da4b3730edbde&from=zbdq4
+http://198.204.234.58:82/live/nfws.m3u8?jsbt=1798390436&jsbk=0d6643daf9d6019a60f3c3ba090d34ae&from=zbdq4
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="卫视",天津卫视
-http://204.12.242.162:82/live/tjws.m3u8?jsbt=1798388679&jsbk=8046ca7dece8c0c3dbcfc106dbca9993&from=zbdq6
+http://69.30.242.162:82/live/tjws.m3u8?jsbt=1798390452&jsbk=bb51e157cead89e60f66ae9741a507e2&from=zbdq6
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.cn/tv/宁夏卫视.png" group-title="卫视",宁夏卫视
-http://204.12.242.162:82/live/nxws.m3u8?jsbt=1798388663&jsbk=8ac312d5fefeec046efc7247aaaf3396&from=zbdq4
+http://204.12.242.162:82/live/nxws.m3u8?jsbt=1798390436&jsbk=b6be061e17410c52d0247ab862a064ae&from=zbdq4
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/安徽卫视.png" group-title="卫视",安徽卫视
 http://39.165.39.49:19901/tsfile/live/1134_1.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.cn/tv/安徽卫视.png" group-title="卫视",安徽卫视
-http://69.30.254.58:82/live/ahws.m3u8?jsbt=1798388663&jsbk=a41a20abcbe5175f0180bad338dc0e83&from=zbdq6
-#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视",山东卫视
-http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0
+http://198.204.233.130:82/live/ahws.m3u8?jsbt=1798390436&jsbk=dc62341156b16b41fd520c853d5a6929&from=zbdq6
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视",山东卫视
 http://120.224.84.170:8085/hls/8/index.m3u8
-#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
-http://zh.sqitv.com:888/hls/68/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://live.fanmingming.cn/tv/山东卫视.png" group-title="卫视",山东卫视
+http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
 http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://live.fanmingming.cn/tv/山西卫视.png" group-title="卫视",山西卫视
+http://zh.sqitv.com:888/hls/68/index.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="卫视",广东卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0125_1.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="卫视",广东卫视
-http://69.30.254.58:82/live/gdws.m3u8?jsbt=1798388675&jsbk=f1da94cf68838263edce8318b1a1930c
+http://173.208.211.242:82/live/gdws.m3u8?jsbt=1798390449&jsbk=c4d003a18f4c880b81f71617fa4dbda7
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://live.fanmingming.cn/tv/广西卫视.png" group-title="卫视",广西卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0113_1.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://live.fanmingming.cn/tv/广西卫视.png" group-title="卫视",广西卫视
@@ -200,21 +206,21 @@ http://120.198.95.220:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://live.fanmingming.cn/tv/延边卫视.png" group-title="卫视",延边卫视
 http://satellitepull.cnr.cn/live/wxybws/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.cn/tv/新疆卫视.png" group-title="卫视",新疆卫视
-http://69.30.226.42:82/live/xjws.m3u8?jsbt=1798388663&jsbk=b9e25adb876e2a9981b857dbc60d5505&from=zbdq6
-#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/江苏卫视.png" group-title="卫视",江苏卫视
-http://120.198.95.220:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&down=1
+http://173.208.190.226:88/applive/xjws.m3u8?u=216.167.120.98&t=1798390436&k=58ecd49e536b6a0d0d600c063b1a9be4&a=zbdq6
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/江苏卫视.png" group-title="卫视",江苏卫视
 http://39.165.39.49:85/tsfile/live/1129_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.cn/tv/江苏卫视.png" group-title="卫视",江苏卫视
+http://120.198.95.220:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://live.fanmingming.cn/tv/江西卫视.png" group-title="卫视",江西卫视
-http://69.30.251.138:88/applive/jxws.m3u8?u=216.167.120.98&t=1798388663&k=e84d3bd4c81e2a9198d56e1a9852e792&a=zbdq4
+http://69.30.251.138:88/applive/jxws.m3u8?u=216.167.120.98&t=1798390436&k=2f4501949eb41cff7ab82ae9af165d33&a=zbdq4
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://live.fanmingming.cn/tv/河北卫视.png" group-title="卫视",河北卫视
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 #EXTINF:-1 tvg-name="河北卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="卫视",河北卫视
-http://204.12.224.154:82/live/hews.m3u8?jsbt=1798388676&jsbk=3dc638e729bb5a1c39faa81f029ac15b
+http://204.12.224.154:82/live/hews.m3u8?jsbt=1798390450&jsbk=11ae1a992140363a5b688252254a183e
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://live.fanmingming.cn/tv/河南卫视.png" group-title="卫视",河南卫视
 http://39.165.39.49:85/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="卫视",河南卫视
-http://69.30.226.42:82/live/haws.m3u8?jsbt=1798388677&jsbk=0010e8e148822168840deccee3942fb4&from=zbdq5
+http://198.204.233.130:82/live/haws.m3u8?jsbt=1798390451&jsbk=50cacf93a72e8a83ffd6082ab69f0393&from=zbdq5
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.cn/tv/浙江卫视.png" group-title="卫视",浙江卫视
@@ -222,21 +228,21 @@ http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="卫视",深圳卫视
 http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="卫视",深圳卫视
-http://69.30.254.58:82/live/szws.m3u8?jsbt=1798388678&jsbk=5b7554278ed5f9662b2608abfe4c152f
-#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视",湖北卫视
-http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=1&authid=0
+http://173.208.211.242:82/live/szws.m3u8?jsbt=1798390452&jsbk=f78e46de04012efa7de3aec3cb2e4afd
 #EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视",湖北卫视
 http://120.198.95.220:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="卫视",湖南卫视
-https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.cn/tv/湖北卫视.png" group-title="卫视",湖北卫视
+http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="卫视",湖南卫视
+https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.cn/tv/湖南卫视.png" group-title="卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.cn/tv/甘肃卫视.png" group-title="卫视",甘肃卫视
 http://39.165.150.207:19901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="卫视",甘肃卫视
-http://204.12.230.74:82/live/gsws.m3u8?jsbt=1798388676&jsbk=473469a33c8fe40b4b566ec8860772f0
+http://204.12.230.74:82/live/gsws.m3u8?jsbt=1798390450&jsbk=8f1eda4579845ccde3b695a9e7ee9b7d
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.cn/tv/西藏卫视.png" group-title="卫视",西藏卫视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-name="西藏卫视藏语" tvg-logo="https://live.fanmingming.cn/tv/西藏卫视藏语.png" group-title="卫视",西藏卫视藏语
@@ -244,21 +250,21 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.cn/tv/贵州卫视.png" group-title="卫视",贵州卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0120_2.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.cn/tv/贵州卫视.png" group-title="卫视",贵州卫视
-http://204.12.230.74:88/applive/gzws.m3u8?u=216.167.120.98&t=1798388664&k=5ecf6e6f3733f46b489b7434cdcad437&a=cdnwh90
+http://204.12.230.74:88/applive/gzws.m3u8?u=216.167.120.98&t=1798390437&k=7afecf5f16ac0664ffea461a36fc5229&a=cdnwh90
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="卫视",辽宁卫视
-http://204.12.230.74:88/applive/lnws.m3u8?u=216.167.120.98&t=1798388677&k=e13937dd57223335cf81066aaa30f1a8&a=cdnwh90
+http://204.12.230.74:88/applive/lnws.m3u8?u=216.167.120.98&t=1798390450&k=18d73dd18bf516a07da952790febc5bb&a=cdnwh90
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.cn/tv/重庆卫视.png" group-title="卫视",重庆卫视
 http://39.165.150.207:19901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.cn/tv/重庆卫视.png" group-title="卫视",重庆卫视
-http://173.208.251.42:88/applive/cqws.m3u8?u=216.167.120.98&t=1798388664&k=b45c287cf6b91cd19fae2940756e744c&a=zbdq6
+http://74.91.31.18:82/live/cqws.m3u8?jsbt=1798390437&jsbk=804e3d89880ef8447d83e559c7b3c7d7&from=zbdq6
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="卫视",陕西卫视
-http://107.150.39.250:82/live/snws.m3u8?jsbt=1798388678&jsbk=69843ab32b2ad298add11d24379ddcca&from=zbdq6
+http://107.150.39.250:82/live/snws.m3u8?jsbt=1798390452&jsbk=72d41a2a2c7f369de8f3511d102ff57b&from=zbdq6
 #EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="卫视",青海卫视
-http://107.150.60.122:88/applive/qhws.m3u8?u=216.167.120.98&t=1798388677&k=0b4ba0ce6c20482cbb7902c46c4c76dd&a=zbdq6
+http://107.150.60.122:88/applive/qhws.m3u8?u=216.167.120.98&t=1798390451&k=e78a1153bbfcd401ef17e817b2a2361d&a=zbdq6
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.cn/tv/黑龙江卫视.png" group-title="卫视",黑龙江卫视
 http://120.198.95.220:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="卫视",黑龙江卫视
-http://173.208.155.26:88/applive/hljws.m3u8?u=216.167.120.98&t=1798388677&k=bb78462145f6c838fbc69b0cbadb5651&a=zbdq5
+http://198.204.234.58:82/live/hljws.m3u8?jsbt=1798390451&jsbk=1f01becd365beb8e023bb8130a33d843&from=zbdq5
 #EXTINF:-1 tvg-name="AstroAOD" tvg-logo="https://live.fanmingming.cn/tv/Astro%20AOD.png" group-title="港澳台",AstroAOD
 http://cdn5.163189.xyz/163189/aod
 #EXTINF:-1 tvg-name="HOYTV" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/HOY%20TV.png" group-title="港澳台",HOYTV
@@ -297,22 +303,20 @@ http://cdn5.163189.xyz/163189/fhzw
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 tvg-name="凤凰资讯台" tvg-logo="https://live.fanmingming.cn/tv/凤凰资讯频道.png" group-title="港澳台",凤凰资讯台
 http://cdn5.163189.xyz/163189/fhzx
-#EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/凤凰香港台.png" group-title="港澳台",凤凰香港
-http://qctv.fengshows.cn/live/0701phk72.flv?txSecret=d96794a0aae7a8d33192f6731339e6e2&txTime=6b313bb9
 #EXTINF:-1 tvg-name="凤凰香港" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png" group-title="港澳台",凤凰香港
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 #EXTINF:-1 tvg-name="凤凰香港台" tvg-logo="https://live.fanmingming.cn/tv/凤凰香港频道.png" group-title="港澳台",凤凰香港台
 http://cdn5.163189.xyz/163189/fhhk
-#EXTINF:-1 tvg-name="华丽翡翠台" tvg-logo="https://live.fanmingming.cn/tv/华丽翡翠台.png" group-title="港澳台",华丽翡翠台
-http://cdn5.163189.xyz/163189/hlt
+#EXTINF:-1 tvg-name="华丽翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/华丽翡翠台.png" group-title="港澳台",华丽翡翠台
+http://cdn5.163189.xyz/163189/jade
 #EXTINF:-1 tvg-name="南国都市" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广州南国都市.png" group-title="港澳台",南国都市
-https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=f10dd73c79e885223c5eaffba9b5f59e&txTime=1a2b84a6b3c
+https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=ce165ad26c31ed0a1bf332d48f6c5de8&txTime=1a2b8667e4c
 #EXTINF:-1 tvg-name="台视新闻" tvg-logo="https://live.fanmingming.cn/tv/台视新闻.png" group-title="港澳台",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="广东体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广东体育.png" group-title="港澳台",广东体育
 https://2.fast.hidns.vip/163189/gdty
 #EXTINF:-1 tvg-name="广州综合" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/广州综合.png" group-title="港澳台",广州综合
-https://tencentplaywebsite.gztv.com/live/zonghes.m3u8?txSecret=6808cd67fe7417ff325a261eefa9bf85&txTime=1a2b849d4e6
+https://tencentplaywebsite.gztv.com/live/zonghes.m3u8?txSecret=f59aeaf3aa0c6af1a4f8320e012fd39e&txTime=1a2b865d21f
 #EXTINF:-1 tvg-name="无线新闻" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/无线新闻.png" group-title="港澳台",无线新闻
 http://cdn5.163189.xyz/163189/wxxw
 #EXTINF:-1 tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png" group-title="港澳台",无线新闻台
@@ -320,7 +324,7 @@ http://cdn5.163189.xyz/163189/wxxw
 #EXTINF:-1 tvg-name="明珠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/明珠台.png" group-title="港澳台",明珠台
 http://cdn5.163189.xyz/163189/mzt
 #EXTINF:-1 tvg-name="海峡卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海峡卫视.png" group-title="港澳台",海峡卫视
-https://live1-fuyun.fjtv.net/haixiapd/hd/live.m3u8?_upt=526265a21798398193
+https://live1-fuyun.fjtv.net/haixiapd/hd/live.m3u8?_upt=18b37ba11798400021
 #EXTINF:-1 tvg-name="港台电视31" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK31.png" group-title="港澳台",港台电视31
 https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-name="港台电视32" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/RTHK32.png" group-title="港澳台",港台电视32
@@ -334,7 +338,7 @@ http://cdn5.163189.xyz/163189/as
 #EXTINF:-1 tvg-name="纬来精采" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/gangaotai/Weilai7.png" group-title="港澳台",纬来精采
 http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/翡翠台.png" group-title="港澳台",翡翠台
-http://cdn5.163189.xyz/163189/fct
+https://10.fast.hidns.vip/163189/fct/
 #EXTINF:-1 tvg-name="翡翠台北美版" tvg-logo="https://live.fanmingming.cn/tv/翡翠台北美版.png" group-title="港澳台",翡翠台北美版
 http://cdn5.163189.xyz/163189/j1
 #EXTINF:-1 tvg-name="耀才财经" tvg-logo="https://live.fanmingming.cn/tv/耀才财经.png" group-title="港澳台",耀才财经
@@ -479,8 +483,6 @@ http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjian
 http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="句容新闻综合" tvg-logo="https://live.fanmingming.cn/tv/句容新闻综合.png" group-title="地方台",句容新闻综合
 http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd
-#EXTINF:-1 tvg-name="句容生活" tvg-logo="https://live.fanmingming.cn/tv/句容生活.png" group-title="地方台",句容生活
-http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林乡村" tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林乡村.png" group-title="地方台",吉林乡村
 https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="名山综合" tvg-logo="https://live.fanmingming.cn/tv/名山综合.png" group-title="地方台",名山综合
@@ -550,9 +552,9 @@ http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 #EXTINF:-1 tvg-name="延边-2" tvg-logo="https://live.fanmingming.cn/tv/延边-2.png" group-title="地方台",延边-2
 http://stream5.jlntv.cn/wq/playlist.m3u8
 #EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="地方台",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="地方台",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
+#EXTINF:-1 tvg-name="延边卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="地方台",延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-name="开化国家公园" tvg-logo="https://live.fanmingming.cn/tv/开化国家公园.png" group-title="地方台",开化国家公园
 http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
 #EXTINF:-1 tvg-name="开化新闻综合" tvg-logo="https://live.fanmingming.cn/tv/开化新闻综合.png" group-title="地方台",开化新闻综合
@@ -606,9 +608,9 @@ http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-name="松阳综合" tvg-logo="https://live.fanmingming.cn/tv/松阳综合.png" group-title="地方台",松阳综合
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
 #EXTINF:-1 tvg-name="柳河综合" tvg-logo="https://live.fanmingming.cn/tv/柳河综合.png" group-title="地方台",柳河综合
-http://stream5.jlntv.cn/lh/sd/live.m3u8?_upt=db16d5e41702758050
-#EXTINF:-1 tvg-name="柳河综合" tvg-logo="https://live.fanmingming.cn/tv/柳河综合.png" group-title="地方台",柳河综合
 http://stream3.jlntv.cn:80/aac_lhgb/sd/live.m3u8
+#EXTINF:-1 tvg-name="柳河综合" tvg-logo="https://live.fanmingming.cn/tv/柳河综合.png" group-title="地方台",柳河综合
+http://stream5.jlntv.cn/lh/sd/live.m3u8?_upt=db16d5e41702758050
 #EXTINF:-1 tvg-name="格莱美音乐台" tvg-logo="https://live.fanmingming.cn/tv/格莱美音乐台.png" group-title="地方台",格莱美音乐台
 http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
 #EXTINF:-1 tvg-name="桦甸综合" tvg-logo="https://live.fanmingming.cn/tv/桦甸综合.png" group-title="地方台",桦甸综合
@@ -666,9 +668,9 @@ http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江动听" tvg-logo="https://live.fanmingming.cn/tv/浙江动听.png" group-title="地方台",浙江动听
 http://ls.qingting.fm/live/4866.m3u8
 #EXTINF:-1 tvg-name="浙江国际" tvg-logo="https://live.fanmingming.cn/tv/浙江国际.png" group-title="地方台",浙江国际
-http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江国际" tvg-logo="https://live.fanmingming.cn/tv/浙江国际.png" group-title="地方台",浙江国际
 http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" tvg-logo="https://live.fanmingming.cn/tv/浙江国际.png" group-title="地方台",浙江国际
+http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://live.fanmingming.cn/tv/浙江少儿.png" group-title="地方台",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 tvg-name="浙江少儿" tvg-logo="https://live.fanmingming.cn/tv/浙江少儿.png" group-title="地方台",浙江少儿
@@ -679,12 +681,12 @@ http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
 #EXTINF:-1 tvg-name="浙江数码时代" tvg-logo="https://live.fanmingming.cn/tv/浙江数码时代.png" group-title="地方台",浙江数码时代
 http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江新闻.png" group-title="地方台",浙江新闻
-http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://live.fanmingming.cn/tv/浙江新闻.png" group-title="地方台",浙江新闻
 http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang5.png" group-title="地方台",浙江新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江新闻.png" group-title="地方台",浙江新闻
+http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
 #EXTINF:-1 tvg-name="浙江民生" tvg-logo="https://live.fanmingming.cn/tv/浙江民生.png" group-title="地方台",浙江民生
 http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
 #EXTINF:-1 tvg-name="浙江民生" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang4.png" group-title="地方台",浙江民生
@@ -737,14 +739,14 @@ https://ls.qingting.fm/live/5043/64k.m3u8
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
 #EXTINF:-1 tvg-name="珲春新闻综合" tvg-logo="https://live.fanmingming.cn/tv/珲春新闻综合.png" group-title="地方台",珲春新闻综合
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot
-#EXTINF:-1 tvg-name="璧山综合" tvg-logo="https://live.fanmingming.cn/tv/璧山综合.png" group-title="地方台",璧山综合
-http://222.179.42.129:8181/hls1.m3u8
 #EXTINF:-1 tvg-name="甘孜综合" tvg-logo="https://live.fanmingming.cn/tv/甘孜综合.png" group-title="地方台",甘孜综合
 http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
 #EXTINF:-1 tvg-name="甘肃经济" tvg-logo="https://live.fanmingming.cn/tv/甘肃经济.png" group-title="地方台",甘肃经济
 https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8
 #EXTINF:-1 tvg-name="甘肃都市" tvg-logo="https://live.fanmingming.cn/tv/甘肃都市.png" group-title="地方台",甘肃都市
 https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
+#EXTINF:-1 tvg-name="白银综合" tvg-logo="https://live.fanmingming.cn/tv/白银综合.png" group-title="地方台",白银综合
+http://play.kankanlive.com/live/1720408089419110.m3u8
 #EXTINF:-1 tvg-name="磐石综合" tvg-logo="https://live.fanmingming.cn/tv/磐石综合.png" group-title="地方台",磐石综合
 http://stream5.jlntv.cn/ps/sd/live.m3u8?_upt=e05f429d1702757565
 #EXTINF:-1 tvg-name="磐石综合" tvg-logo="https://live.fanmingming.cn/tv/磐石综合.png" group-title="地方台",磐石综合
@@ -756,13 +758,13 @@ http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-name="福州左海之声" tvg-logo="https://live.fanmingming.cn/tv/福州左海之声.png" group-title="地方台",福州左海之声
 https://live.zohi.tv/audio/s10001-FM901/index.m3u8
 #EXTINF:-1 tvg-name="福州生活" tvg-logo="https://live.fanmingming.cn/tv/福州生活.png" group-title="地方台",福州生活
-http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-name="福建新闻" tvg-logo="https://live.fanmingming.cn/tv/福建新闻.png" group-title="地方台",福建新闻
 http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="福建经济" tvg-logo="https://live.fanmingming.cn/tv/福建经济.png" group-title="地方台",福建经济
 http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="福建综合" tvg-logo="https://live.fanmingming.cn/tv/福建综合.png" group-title="地方台",福建综合
-https://live2-fuyun.fjtv.net/zhpd/hd/live.m3u8?_upt=b0e9b5871798398586
+https://live2-fuyun.fjtv.net/zhpd/hd/live.m3u8?_upt=6e3a3b0b1798400402
 #EXTINF:-1 tvg-name="第一财经" tvg-logo="https://live.fanmingming.cn/tv/第一财经.png" group-title="地方台",第一财经
 http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="缙云新闻综合" tvg-logo="https://live.fanmingming.cn/tv/缙云新闻综合.png" group-title="地方台",缙云新闻综合
@@ -825,10 +827,10 @@ http://dassby.qqff.top:99/live/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9/index.m3u8
 http://dassby.qqff.top:99/live/%E8%BE%BD%E5%AE%81%E5%BD%B1%E8%A7%86%E5%89%A7/index.m3u8
 #EXTINF:-1 tvg-name="辽宁生活" tvg-logo="https://live.fanmingming.cn/tv/辽宁生活.png" group-title="地方台",辽宁生活
 http://dassby.qqff.top:99/live/%E8%BE%BD%E5%AE%81%E7%94%9F%E6%B4%BB/index.m3u8
-#EXTINF:-1 tvg-name="辽宁经济" tvg-logo="https://live.fanmingming.cn/tv/辽宁经济.png" group-title="地方台",辽宁经济
-http://ls.qingting.fm/live/23797.m3u8
 #EXTINF:-1 tvg-name="辽宁经济" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/liaoning/Liaoning7.png" group-title="地方台",辽宁经济
 http://dassby.qqff.top:99/live/%E8%BE%BD%E5%AE%81%E7%BB%8F%E6%B5%8E/index.m3u8
+#EXTINF:-1 tvg-name="辽宁经济" tvg-logo="https://live.fanmingming.cn/tv/辽宁经济.png" group-title="地方台",辽宁经济
+http://ls.qingting.fm/live/23797.m3u8
 #EXTINF:-1 tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="地方台",辽宁都市
 http://dassby.qqff.top:99/live/%E8%BE%BD%E5%AE%81%E9%83%BD%E5%B8%82/index.m3u8
 #EXTINF:-1 tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.cn/tv/辽宁都市.png" group-title="地方台",辽宁都市
@@ -854,7 +856,7 @@ http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="邯郸科技教育" tvg-logo="https://live.fanmingming.cn/tv/邯郸科技教育.png" group-title="地方台",邯郸科技教育
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="重温经典" tvg-logo="https://live.fanmingming.cn/tv/重温经典.png" group-title="地方台",重温经典
-https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=01184b96-247b-4c1e-a80d-5742b57b8aee&term=1798391949673&timestamp=1798388349673&sign=9e510e4e8693619a79bfa4a737903495&t=1&v=206&auth_key=1798388349-0-0-c6b788f663fda1c91c4e929dfa8536e9
+https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=feb06975-c4c0-4b9e-8509-08bc7f90a04f&term=1798393758049&timestamp=1798390158049&sign=635dbc9a694ebd134c693097808cd837&t=1&v=206&auth_key=1798390158-0-0-2c542813de8fa4d3043b0ac83aa882d7
 #EXTINF:-1 tvg-name="金华东阳综合" tvg-logo="https://live.fanmingming.cn/tv/金华东阳综合.png" group-title="地方台",金华东阳综合
 http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
 #EXTINF:-1 tvg-name="金川乡村" tvg-logo="https://live.fanmingming.cn/tv/金川乡村.png" group-title="地方台",金川乡村
@@ -888,9 +890,9 @@ https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 tvg-name="黑龙江文体" tvg-logo="https://live.fanmingming.cn/tv/黑龙江文体.png" group-title="地方台",黑龙江文体
 http://112.99.193.34:9901/tsfile/live/1022_1.m3u8?
 #EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="https://live.fanmingming.cn/tv/黑龙江新闻.png" group-title="地方台",黑龙江新闻
-https://ls.qingting.fm/live/4974/64k.m3u8
-#EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="https://live.fanmingming.cn/tv/黑龙江新闻.png" group-title="地方台",黑龙江新闻
 http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?
+#EXTINF:-1 tvg-name="黑龙江新闻" tvg-logo="https://live.fanmingming.cn/tv/黑龙江新闻.png" group-title="地方台",黑龙江新闻
+https://ls.qingting.fm/live/4974/64k.m3u8
 #EXTINF:-1 tvg-name="龙井综合" tvg-logo="https://live.fanmingming.cn/tv/龙井综合.png" group-title="地方台",龙井综合
 http://stream9.jlntv.cn:80/aac_longjinggb/playlist.m3u8
 #EXTINF:-1 tvg-name="龙泉新闻综合" tvg-logo="https://live.fanmingming.cn/tv/龙泉新闻综合.png" group-title="地方台",龙泉新闻综合
@@ -903,195 +905,255 @@ http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed
 http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
 #EXTINF:-1 tvg-name="音乐现场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/音乐现场.png" group-title="其他",音乐现场
 https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="斗鱼电影6" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影6.png" group-title="电影频道",斗鱼电影6
+http://openhls-hw.douyucdn2.cn/live/2793084r4fIidWCH_2000.m3u8?txSecret=2def874d59a5712ab2435747eabadbdc&txTime=6b315b5b&token=h5-douyu-0-2793084-874fa9f1582024c762b4ca5efb9a3cd1&did=10000000000000000000000000001501&origin=hw&sid=440052561
+#EXTINF:-1 tvg-name="斗鱼电影HD3" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影HD3.png" group-title="电影频道",斗鱼电影HD3
+http://openhls-hw.douyucdn2.cn/live/122402rK7MO9bXSq_2000.m3u8?txSecret=37efb1ab18a8784776f8d607d77d14b6&txTime=6b315a3f&token=h5-douyu-0-122402-e49812654c586dd64934815ffd38bf3c&did=10000000000000000000000000001501&origin=dy&sid=439628975
+#EXTINF:-1 tvg-name="斗鱼电影HD4" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影HD4.png" group-title="电影频道",斗鱼电影HD4
+http://openhls-hw.douyucdn2.cn/live/85894rmovieChow_2000.m3u8?txSecret=499fcb1c2892e9427ab30f05430fe4a1&txTime=6b315eb2&token=h5-douyu-0-85894-48cfa06b67768b5e38a8ba671b570ee6&did=10000000000000000000000000001501&origin=dy&sid=439629563
+#EXTINF:-1 tvg-name="斗鱼电影HD40" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影HD40.png" group-title="电影频道",斗鱼电影HD40
+http://openhls-hw.douyucdn2.cn/live/1226741rJBEGFi9N_2000.m3u8?txSecret=7b38f211253e2a4d2ceb476ed61e77d3&txTime=6b315ae6&token=h5-douyu-0-1226741-7157f131bfd9b797d7371d4d66f3a2fa&did=10000000000000000000000000001501&origin=dy&sid=440044350
+#EXTINF:-1 tvg-name="斗鱼电影HD6" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影HD6.png" group-title="电影频道",斗鱼电影HD6
+http://openhls-hw.douyucdn2.cn/live/747764rK1eccad1m_2000.m3u8?txSecret=4ca36b18fb7985394109cdc48d244f1c&txTime=6b3159b6&token=h5-douyu-0-747764-37cf7dabdfba240685d8acad91e71fbc&did=10000000000000000000000000001501&origin=dy&sid=438939146
+#EXTINF:-1 tvg-name="斗鱼电影HD7" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电影HD7.png" group-title="电影频道",斗鱼电影HD7
+http://openhls-hw.douyucdn2.cn/live/20415rnWbjg6Ex1K_2000.m3u8?txSecret=6db33754ca9f2946dea846444627e135&txTime=6b3159ea&token=h5-douyu-0-20415-ca826c8f270b0e6029e0c54c01b5a20f&did=10000000000000000000000000001501&origin=dy&sid=439628981
+#EXTINF:-1 tvg-name="中华小当家" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png" group-title="动漫频道",中华小当家
+http://39.173.33.2/al.flv.huya.com/src/1449588921-1449588921-6225937008338927616-2789274526-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695218&wsTime=6b3143fe&seqid=2407284310&uid=1471646695218&txyp=o%3Aczeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b3f5ed4b61959b195d58543f19e5af9b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=ozzT-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="哆啦A梦" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" group-title="动漫频道",哆啦A梦
+http://39.173.33.2/al.flv.huya.com/src/1524418078-1524418078-6547325790441177088-3048959612-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695223&wsTime=6b3143fe&seqid=2407640180&uid=1471646695223&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c02696118b1bb1ef2165499a2555d894&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=jzw2-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="喜羊羊与灰太狼" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/喜羊羊灰太狼.png" group-title="动漫频道",喜羊羊与灰太狼
+http://39.173.33.2/al.flv.huya.com/src/1199563459172-1199563459172-5444230055406338048-2399127041800-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695222&wsTime=6b3143fe&seqid=2407645858&uid=1471646695222&t=3&fs=bgct&ctype=huya_commserver&wsSecret=bedfea14cd18ca77cbfeaadea400c0cb&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=IrI-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="海绵宝宝" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/海绵宝宝.png" group-title="动漫频道",海绵宝宝
+http://openhls-hw.douyucdn2.cn/live/3949681roawRgaIc.flv?txSecret=c923662380840add09bd2d0d740494d0&txTime=6b315ef2&token=cph-iosmpro-0-3949681-d4e19af8d3425f9ee56327fa6c88f576&did=04bbfd4eff8ba9be21927f828875f952&origin=hw&sid=436613413
+#EXTINF:-1 tvg-name="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" group-title="动漫频道",灌篮高手
+https://tx-flv-web.yy.com/live/15013_xv_1382735626_1382735626_0_0_0-15013_xa_1382735626_1382735626_0_0_0-0-0-0-0-0-1797147752843532.flv?codec=orig&appid=15013&rts_tk=bc772542dbf4686b55230532435a9dca&secret=318fe395b050aa4a0e789bfcf7987561&t=1798391082&stream_key=15013_xv_1382735626_1382735626_0_0_0&r_stream_key=15013_xa_1382735626_1382735626_0_0_0&channelid=1382735626&mtk=1&line_seq=10&cp_id=9&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+#EXTINF:-1 tvg-name="猫和老鼠" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" group-title="动漫频道",猫和老鼠
+http://36.163.112.132/src/1423782038-1423782038-6115097289842229248-2847687532-10057-A-0-1.flv?302_type=extreme_cold_aggr&ctype=huya_commserver&domain=tx.flv.huya.com&fs=bgct&ratio=0&redirect_from=pod.cn-cn3342g1.58188.nss&seqid=2407508190&t=3&uid=1471646695220&uuid=1471646695220&ver=1&wsSecret=543f4025ca1d11331a10a58e09aad113&wsTime=6b3143fe
 #EXTINF:-1 tvg-name="三国演义" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/三国演义.png" group-title="剧集轮播",三国演义
-http://39.173.33.2/al.flv.huya.com/src/1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666911&wsTime=6b313d14&seqid=1890838576&uid=1471646666911&txyp=o%3Atyeic12%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=9cad42965bbfd1649bbc8e7340ca3ca3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=jem0-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1524439845-1524439845-6547419278994309120-3049003146-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695307&wsTime=6b314401&seqid=2434360713&uid=1471646695307&txyp=o%3Atyeic12%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=751292ff4036163ee85bbb853fa1d724&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=jem0-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="与凤行" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",与凤行
-http://39.173.33.2/al.flv.huya.com/src/1099531840942-1099531840942-86814886918619136-2199063805340-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666956&wsTime=6b313d15&seqid=1897718412&uid=1471646666956&t=3&fs=bgct&ctype=huya_commserver&wsSecret=42ecaee3c048bf891a1cd1c62f14a607&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=Oa3W-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531840942-1099531840942-86814886918619136-2199063805340-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695316&wsTime=6b314401&seqid=2437325395&uid=1471646695316&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a692559f39ae43f8b9460e1565ae47e9&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=Oa3W-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="乌龙闯情关" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/乌龙闯情关.png" group-title="剧集轮播",乌龙闯情关
-http://al.flv.huya.com/src/1099531840848-1099531840848-86814483191693312-2199063805152-10057-A-0-1.flv?uid=1471646666923&uuid=1471646666923&wsSecret=46ea4182f6efead852509ae80374f73a&wsTime=6b313d14&ctype=huya_commserver&fs=bgct&ratio=0&ver=1&t=3&seqid=1892617065
+http://39.173.33.2/al.flv.huya.com/src/1099531840848-1099531840848-86814483191693312-2199063805152-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695309&wsTime=6b314401&seqid=2435079824&uid=1471646695309&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f88d25f4f56815a0931c56134a778c05&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=X1kS-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="亮剑" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/亮剑.png" group-title="剧集轮播",亮剑
-http://39.173.33.2/al.flv.huya.com/src/1239543153972-1239543153972-11135015062081634304-2479086431400-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666880&wsTime=6b313d13&seqid=1879487392&uid=1471646666880&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d3ae93c6dccd48c24183fa2c4e305ee1&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=fLGH-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543153972-1239543153972-11135015062081634304-2479086431400-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695271&wsTime=6b314400&seqid=2423704429&uid=1471646695271&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c7af6e0309b8c68394c240f714631a8f&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=fLGH-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="仙剑奇侠传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/仙剑奇侠传.png" group-title="剧集轮播",仙剑奇侠传
-https://ks-flv-web.yy.com/live/15013_xv_1382749903_1382749903_0_0_0-15013_xa_1382749903_1382749903_0_0_0-0-0-0-0-0-1798387084654864.flv?codec=orig&appid=15013&rts_tk=cc9abb0db8f6267ead90a9bb1b192aa1&secret=0231b5af000f32d8c0d70e06c4925810&t=1798389311&stream_key=15013_xv_1382749903_1382749903_0_0_0&r_stream_key=15013_xa_1382749903_1382749903_0_0_0&channelid=1382749903&cp_id=1&mtk=1&line_seq=14&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1382749903_1382749903_0_0_0-15013_xa_1382749903_1382749903_0_0_0-0-0-0-0-0-1798389919036149.flv?codec=orig&appid=15013&rts_tk=0873aef3b0fb6f01302b5e74e9c6e46b&secret=5eb44eb77c7f57b096568446d0d232b8&t=1798391040&stream_key=15013_xv_1382749903_1382749903_0_0_0&r_stream_key=15013_xa_1382749903_1382749903_0_0_0&channelid=1382749903&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="伪装者" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/伪装者.png" group-title="剧集轮播",伪装者
-https://ks-flv-web.yy.com/live/15013_xv_1354936244_1354936244_0_0_0-15013_xa_1354936244_1354936244_0_0_0-0-0-0-0-0-1798385940175988.flv?codec=orig&appid=15013&rts_tk=be34869137579a1bff801b57cf9af182&secret=980e10033737ca0aa747684d1fd3c097&t=1798389312&stream_key=15013_xv_1354936244_1354936244_0_0_0&r_stream_key=15013_xa_1354936244_1354936244_0_0_0&channelid=1354936244&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1354936244_1354936244_0_0_0-15013_xa_1354936244_1354936244_0_0_0-0-0-0-0-0-1798388716971416.flv?codec=orig&appid=15013&rts_tk=3fb4b356c29d61c9813ee1a50f767063&secret=80dbec3a8f9da5e4f8dfc0c4537cbb96&t=1798391067&stream_key=15013_xv_1354936244_1354936244_0_0_0&r_stream_key=15013_xa_1354936244_1354936244_0_0_0&channelid=1354936244&line_seq=14&cp_id=1&mtk=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="倚天屠龙记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/倚天屠龙记苏有朋.png" group-title="剧集轮播",倚天屠龙记
-http://39.173.33.2/al.flv.huya.com/src/1394565214-1394565214-5989611986269241344-2789253884-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666889&wsTime=6b313d13&seqid=1881501531&uid=1471646666889&t=3&fs=bgct&ctype=huya_commserver&wsSecret=2c13c4d248c2782adcb3977b4657a13e&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=oLRP-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394565214-1394565214-5989611986269241344-2789253884-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695280&wsTime=6b314400&seqid=2427563466&uid=1471646695280&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1a3acbee106684cb55a96f64cd79c803&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=oLRP-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="唐诡之西行" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",唐诡之西行
-http://36.158.213.49/al.flv.huya.com/src/1099531840844-1099531840844-86814466011824128-2199063805144-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666920&wsTime=6b313d14&seqid=1891864807&uid=1471646666920&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a5bf75f89bfdfb6dfac77c5b181fa09a&ali_302c=700&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666000&ali_stream_type=00&ali_orig_station=cn7345&ali_st=cn9670&ali_pv=1798388653&ali_rs=CxtT-1798388713&ali_ts=1798388713&ali_g=m43
+http://36.158.213.49/al.flv.huya.com/src/1099531840844-1099531840844-86814466011824128-2199063805144-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695320&wsTime=6b314401&seqid=2438271028&uid=1471646695320&t=3&fs=bgct&ctype=huya_commserver&wsSecret=7b8f102103bec046ba9d69e56554a211&ali_302c=700&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666000&ali_stream_type=00&ali_orig_station=cn7345&ali_st=cn9670&ali_pv=1798390337&ali_rs=CxtT-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="士兵突击" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/士兵突击.png" group-title="剧集轮播",士兵突击
-http://39.173.33.2/al.flv.huya.com/src/1394575555-1394575555-5989656400526049280-2789274566-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666882&wsTime=6b313d13&seqid=1879686582&uid=1471646666882&t=3&fs=bgct&ctype=huya_commserver&wsSecret=8fdfe1d423f6ebd005f6ba08137338ff&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=a0aY-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575555-1394575555-5989656400526049280-2789274566-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695275&wsTime=6b314400&seqid=2424917721&uid=1471646695275&t=3&fs=bgct&ctype=huya_commserver&wsSecret=3ef77e4cae5296bf5e6491c5e20d6301&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=a0aY-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="大秦赋" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",大秦赋
-http://39.173.33.2/al.flv.huya.com/src/1199564003640-1199564003640-5446568527660056576-2399128130736-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666916&wsTime=6b313d14&seqid=1891405245&uid=1471646666916&t=3&fs=bgct&ctype=huya_commserver&wsSecret=546aa0aef76d8d256e6a8aa61c1d7910&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=Nuyk-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199564003640-1199564003640-5446568527660056576-2399128130736-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695318&wsTime=6b314401&seqid=2437779263&uid=1471646695318&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d9c1dd46159959a35d81567ae3c9c5c3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=Nuyk-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="天龙八部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/天龙八部.png" group-title="剧集轮播",天龙八部
-http://39.173.33.2/al.flv.huya.com/src/1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666884&wsTime=6b313d13&seqid=1879981061&uid=1471646666884&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1e9fa11b3903c18a040ceac9412703b1&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=Zf1Q-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531752675-1099531752675-86435783040303104-2199063628806-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695279&wsTime=6b314400&seqid=2427212810&uid=1471646695279&t=3&fs=bgct&ctype=huya_commserver&wsSecret=5907a1fca8d611564dcc3c98cf7abb71&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=Zf1Q-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="如懿传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",如懿传
-http://39.173.33.2/al.flv.huya.com/src/1239543150223-1239543150223-11134998960249241600-2479086423902-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666930&wsTime=6b313d14&seqid=1893064611&uid=1471646666930&t=3&fs=bgct&ctype=huya_commserver&wsSecret=91468609f6ddd6f66ee063471a4eef02&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=CPMV-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150223-1239543150223-11134998960249241600-2479086423902-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695321&wsTime=6b314401&seqid=2438300363&uid=1471646695321&t=3&fs=bgct&ctype=huya_commserver&wsSecret=013fc031a8a35e8b2eca866820f77d31&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=CPMV-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="少年包青天第一部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天1.png" group-title="剧集轮播",少年包青天第一部
-http://117.148.189.77/src/1423787855-1423787855-6115122273666990080-2847699166-10057-A-0-1.flv?302_type=extreme_cold_aggr&ctype=huya_commserver&domain=tx.flv.huya.com&fs=bgct&ratio=0&redirect_from=pod.cn-cn1918g4.38782.nss&seqid=1877042621&t=3&uid=1471646666870&uuid=1471646666870&ver=1&wsSecret=7c8a0f96543b8955e4cb7cb81fcce594&wsTime=6b313d13
+http://117.148.189.79/src/1423787855-1423787855-6115122273666990080-2847699166-10057-A-0-1.flv?302_type=extreme_cold_aggr&ctype=huya_commserver&domain=tx.flv.huya.com&fs=bgct&ratio=0&redirect_from=pod.cn-cn3342g1.58190.nss&seqid=2421234983&t=3&uid=1471646695263&uuid=1471646695263&ver=1&wsSecret=fcff14642f5a0f11db0852d8c9f13225&wsTime=6b3143ff
 #EXTINF:-1 tvg-name="少年包青天第一部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天.png" group-title="剧集轮播",少年包青天第一部
-https://ks-flv-web.yy.com/live/15013_xv_1356043677_1356043677_0_0_0-15013_xa_1356043677_1356043677_0_0_0-0-0-0-0-0-1798165646394458.flv?codec=orig&appid=15013&rts_tk=fc02aa13436ecd032ee0d4297090faf2&secret=e1c9c52a0ca025c8a004c0164059e670&t=1798389311&stream_key=15013_xv_1356043677_1356043677_0_0_0&r_stream_key=15013_xa_1356043677_1356043677_0_0_0&channelid=1356043677&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1356043677_1356043677_0_0_0-15013_xa_1356043677_1356043677_0_0_0-0-0-0-0-0-1798165646394458.flv?codec=orig&appid=15013&rts_tk=f7af78dfc7a371489c44dcefb53deb50&secret=b6577a61c92e8d16de3029ef3f8cb31f&t=1798391083&stream_key=15013_xv_1356043677_1356043677_0_0_0&r_stream_key=15013_xa_1356043677_1356043677_0_0_0&channelid=1356043677&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="少年包青天第三部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天3.png" group-title="剧集轮播",少年包青天第三部
-https://ks-flv-web.yy.com/live/15013_xv_1382736814_1382736814_0_0_0-15013_xa_1382736814_1382736814_0_0_0-0-0-0-0-0-1798388540054617.flv?codec=orig&appid=15013&rts_tk=437dc37b666ab4be9542bd6e274af169&secret=14061e50c733cecf54d43fba71013586&t=1798389311&stream_key=15013_xv_1382736814_1382736814_0_0_0&r_stream_key=15013_xa_1382736814_1382736814_0_0_0&channelid=1382736814&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1382736814_1382736814_0_0_0-15013_xa_1382736814_1382736814_0_0_0-0-0-0-0-0-1798388540054617.flv?codec=orig&appid=15013&rts_tk=3d05f63884ec22c6787b55937148542e&secret=5649c899ba7ee3ca6a960e8ab392fe23&t=1798391083&stream_key=15013_xv_1382736814_1382736814_0_0_0&r_stream_key=15013_xa_1382736814_1382736814_0_0_0&channelid=1382736814&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="少年包青天第二部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天2.png" group-title="剧集轮播",少年包青天第二部
-http://36.163.112.133/src/1394575548-1394575548-5989656370461278208-2789274552-10057-A-0-1.flv?302_type=extreme_cold_aggr&ctype=huya_commserver&domain=tx.flv.huya.com&fs=bgct&ratio=0&redirect_from=pod.cn-cn1918g4.38781.nss&seqid=1877868092&t=3&uid=1471646666871&uuid=1471646666871&ver=1&wsSecret=4cca29ec40e32e2c403d5feb4ea6e702&wsTime=6b313d13
+http://36.163.114.41/src/1394575548-1394575548-5989656370461278208-2789274552-10057-A-0-1.flv?302_type=extreme_cold_aggr&ctype=huya_commserver&domain=tx.flv.huya.com&fs=bgct&ratio=0&redirect_from=pod.cn-cn3342g1.58188.nss&seqid=2422482001&t=3&uid=1471646695268&uuid=1471646695268&ver=1&wsSecret=7626c297981bc2236ebe714a7d2de7dc&wsTime=6b3143ff
 #EXTINF:-1 tvg-name="庆余年" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/庆余年.png" group-title="剧集轮播",庆余年
-http://39.173.33.2/al.flv.huya.com/src/1423787860-1423787860-6115122295141826560-2847699176-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666891&wsTime=6b313d13&seqid=1881637299&uid=1471646666891&txyp=o%3Aczeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=293e9faa28b555fee71459694cea98ce&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=qV58-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423787860-1423787860-6115122295141826560-2847699176-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695294&wsTime=6b314400&seqid=2431054872&uid=1471646695294&txyp=o%3Aczeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a1457aac53a0d5c645798ee2600bc90c&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=qV58-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="康熙微服私访记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",康熙微服私访记
-http://39.173.33.2/al.flv.huya.com/src/1250011-1250011-5368756364640256-2789274536-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666925&wsTime=6b313d14&seqid=1892741989&uid=1471646666925&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=364745446cb3548c23f47a4b3d1c3276&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=dtio-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1250011-1250011-5368756364640256-2789274536-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695322&wsTime=6b314401&seqid=2438896673&uid=1471646695322&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=761b4ea17f0139603322afceafdbb81e&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=dtio-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="康熙王朝" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/康熙王朝.png" group-title="剧集轮播",康熙王朝
-http://39.173.33.2/al.flv.huya.com/src/1448737923-1448737923-6222281999759966208-2847699110-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666890&wsTime=6b313d13&seqid=1881620431&uid=1471646666890&txyp=o%3Aczeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=07b12a9da7f5616c24d5197787e7a028&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=PByd-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1448737923-1448737923-6222281999759966208-2847699110-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695290&wsTime=6b314400&seqid=2430348762&uid=1471646695290&txyp=o%3Aczeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=2b600263d26f84dbc8585d61e05c38be&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=PByd-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="延禧攻略" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/延禧攻略.png" group-title="剧集轮播",延禧攻略
-http://39.173.33.2/al.flv.huya.com/src/1099531840940-1099531840940-86814878328684544-2199063805336-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666862&wsTime=6b313d12&seqid=1872512429&uid=1471646666862&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d185bb6513d393d397ed457266399e15&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=ledU-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531840940-1099531840940-86814878328684544-2199063805336-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695267&wsTime=6b3143ff&seqid=2421991934&uid=1471646695267&t=3&fs=bgct&ctype=huya_commserver&wsSecret=060db4ede990b181adfe90616bc30039&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=ledU-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="新三国" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新三国.png" group-title="剧集轮播",新三国
-http://39.173.33.2/al.flv.huya.com/src/1423787831-1423787831-6115122170587774976-2847699118-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666863&wsTime=6b313d12&seqid=1872862795&uid=1471646666863&txyp=o%3Acp1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=29e87c30a924397c2e8973dffc62849d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=CipV-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423787831-1423787831-6115122170587774976-2847699118-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695264&wsTime=6b3143ff&seqid=2421250976&uid=1471646695264&txyp=o%3Acp1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d80eb53019a91498bd7a125309ee4bb8&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=CipV-1798390483&ali_ts=1798390483&ali_g=m43
+#EXTINF:-1 tvg-name="新三国（斗鱼）" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新三国.png" group-title="剧集轮播",新三国（斗鱼）
+http://openhls-hw.douyucdn2.cn/live/5908256rr6jlnipa.flv?txSecret=53576b808174a2429bcf1064f7eda49c&txTime=6b315eeb&token=cph-iosmpro-0-5908256-6b1849bc85129f48a7e6730f812d306f&did=09813031e041fffcd76fca31c97b9d8f&origin=dy&sid=414649620
 #EXTINF:-1 tvg-name="新水浒传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新水浒.png" group-title="剧集轮播",新水浒传
-http://39.173.33.2/al.flv.huya.com/src/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666867&wsTime=6b313d13&seqid=1874467104&uid=1471646666867&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d5a4210687314df5dcda5e6d3520e8b6&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=u0q3-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394565188-1394565188-5989611874600091648-2789253832-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695265&wsTime=6b3143ff&seqid=2421248754&uid=1471646695265&t=3&fs=bgct&ctype=huya_commserver&wsSecret=03f7e2bdba59ac25f47dc621ff688424&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=u0q3-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="新白娘子传奇" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新白娘子传奇.png" group-title="剧集轮播",新白娘子传奇
-https://ks-flv-web.yy.com/live/15013_xv_1354490667_1354490667_0_0_0-15013_xa_1354490667_1354490667_0_0_0-0-0-0-0-0-1798165709058350.flv?codec=orig&appid=15013&rts_tk=b58f9bc8a92b3c320c89b759bcf47ba0&secret=aeb2e8873f31df504cbadd1373a6c835&t=1798389299&stream_key=15013_xv_1354490667_1354490667_0_0_0&r_stream_key=15013_xa_1354490667_1354490667_0_0_0&channelid=1354490667&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1354490667_1354490667_0_0_0-15013_xa_1354490667_1354490667_0_0_0-0-0-0-0-0-1798165709058350.flv?codec=orig&appid=15013&rts_tk=430fac5e14e89fa31e5cab4c9fb44156&secret=941a5b676ea756c0af5d03213b3e9360&t=1798391027&stream_key=15013_xv_1354490667_1354490667_0_0_0&r_stream_key=15013_xa_1354490667_1354490667_0_0_0&channelid=1354490667&cp_id=1&mtk=1&line_seq=14&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="柳舟计" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",柳舟计
-http://39.173.33.2/al.flv.huya.com/src/1199561244004-1199561244004-5434715981291192320-2399122611464-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666912&wsTime=6b313d14&seqid=1890894955&uid=1471646666912&t=3&fs=bgct&ctype=huya_commserver&wsSecret=845c81d15a715aee5d7555032c735121&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=vXMM-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199561244004-1199561244004-5434715981291192320-2399122611464-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695312&wsTime=6b314401&seqid=2436003244&uid=1471646695312&t=3&fs=bgct&ctype=huya_commserver&wsSecret=4804bde60d6dddbf25e540d4c2bfa5db&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=vXMM-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="梦中的那片海" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",梦中的那片海
-http://112.48.117.12/al.flv.huya.com/src/1099531840846-1099531840846-86814474601758720-2199063805148-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666921&wsTime=6b313d14&seqid=1892285682&uid=1471646666921&t=3&fs=bgct&ctype=huya_commserver&wsSecret=53e49dad4e47d2fae6c773e69f8bdb6f&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn8061&ali_pv=1798388653&ali_rs=WMVA-1798388713&ali_ts=1798388713&ali_g=m43
+http://112.48.117.12/al.flv.huya.com/src/1099531840846-1099531840846-86814474601758720-2199063805148-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695319&wsTime=6b314401&seqid=2438108095&uid=1471646695319&t=3&fs=bgct&ctype=huya_commserver&wsSecret=6bc12a2360e98b913a290e20a2f39220&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn8061&ali_pv=1798390337&ali_rs=WMVA-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="欢乐颂" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",欢乐颂
-https://ks-flv-web.yy.com/live/15013_xv_1382735624_1382735624_0_0_0-15013_xa_1382735624_1382735624_0_0_0-0-0-0-0-0-1798279277648263.flv?codec=orig&appid=15013&rts_tk=c83f75ca83b6cbdd99306122faee2862&secret=ca1f1020972dd7020c4224750c4937a2&t=1798389313&stream_key=15013_xv_1382735624_1382735624_0_0_0&r_stream_key=15013_xa_1382735624_1382735624_0_0_0&channelid=1382735624&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1382735624_1382735624_0_0_0-15013_xa_1382735624_1382735624_0_0_0-0-0-0-0-0-1798279277648263.flv?codec=orig&appid=15013&rts_tk=f536f9c0ff71615aa947e57e386dc936&secret=03a545d254cb3c878214d70e3bc3ca8a&t=1798391085&stream_key=15013_xv_1382735624_1382735624_0_0_0&r_stream_key=15013_xa_1382735624_1382735624_0_0_0&channelid=1382735624&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="永夜星河" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",永夜星河
-http://39.173.33.2/al.flv.huya.com/src/1199561463578-1199561463578-5435659044440244224-2399123050612-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666929&wsTime=6b313d14&seqid=1893032940&uid=1471646666929&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b68c9b74c465213bd84c8eeece05f500&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=cOmh-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199561463578-1199561463578-5435659044440244224-2399123050612-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695314&wsTime=6b314401&seqid=2436962341&uid=1471646695314&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d56d82e994e20e86012e07d819ee2f73&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=cOmh-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="流水迢迢" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",流水迢迢
-http://39.173.33.2/al.flv.huya.com/src/1199563452337-1199563452337-5444200699304869888-2399127028130-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666918&wsTime=6b313d14&seqid=1891785627&uid=1471646666918&t=3&fs=bgct&ctype=huya_commserver&wsSecret=168d6192109f80e973645d838f1f4877&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=wywO-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199563452337-1199563452337-5444200699304869888-2399127028130-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695315&wsTime=6b314401&seqid=2437252854&uid=1471646695315&t=3&fs=bgct&ctype=huya_commserver&wsSecret=39b7d702daf3fb77cc22789233fd60b1&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=wywO-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="爱情公寓" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/爱情公寓.png" group-title="剧集轮播",爱情公寓
-http://39.173.33.2/al.flv.huya.com/src/1388474069-1388474069-5963450717699047424-2777071594-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666879&wsTime=6b313d13&seqid=1879301388&uid=1471646666879&txyp=o%3Acp1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1548c3bb25b4c568ef3dcf4a15c522ab&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=CGQV-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1388474069-1388474069-5963450717699047424-2777071594-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695287&wsTime=6b314400&seqid=2429192771&uid=1471646695287&txyp=o%3Acp1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d8268d333617f059f9ddd7b734026dfd&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=CGQV-1798390484&ali_ts=1798390484&ali_g=m43
+#EXTINF:-1 tvg-name="爱情公寓（斗鱼）" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/爱情公寓.png" group-title="剧集轮播",爱情公寓（斗鱼）
+http://openhls-hw.douyucdn2.cn/live/4105989rYyUQFChy.flv?txSecret=1eb05ac9063fc22b557f57f97ab85f1c&txTime=6b315ec9&token=cph-iosmpro-0-4105989-8a64c753e065a88cfed95f38a21f0037&did=4472e9f0a0dc11f58b42287a48d8d5ae&origin=hw&sid=439743371
 #EXTINF:-1 tvg-name="父母爱情" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",父母爱情
-https://ks-flv-web.yy.com/live/15013_xv_1354926650_1354926650_0_0_0-15013_xa_1354926650_1354926650_0_0_0-0-0-0-0-0-1798387094338410.flv?codec=orig&appid=15013&rts_tk=442ebfe3ea0930276bb37e52bee1563e&secret=0fee33fd5687591d609f086f60ce7995&t=1798389305&stream_key=15013_xv_1354926650_1354926650_0_0_0&r_stream_key=15013_xa_1354926650_1354926650_0_0_0&channelid=1354926650&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1354926650_1354926650_0_0_0-15013_xa_1354926650_1354926650_0_0_0-0-0-0-0-0-1798389650917415.flv?codec=orig&appid=15013&rts_tk=ff1d3a99347cea43bea3e73e4ff01023&secret=69d3f93f4386a43551795ad111ef48fa&t=1798391069&stream_key=15013_xv_1354926650_1354926650_0_0_0&r_stream_key=15013_xa_1354926650_1354926650_0_0_0&channelid=1354926650&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="玫瑰的故事" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",玫瑰的故事
-http://39.173.33.2/al.flv.huya.com/src/1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666919&wsTime=6b313d14&seqid=1891788468&uid=1471646666919&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c955cf959abdf390224dc20eeec7106d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=i6fO-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199563481280-1199563481280-5444325008543318016-2399127086016-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695317&wsTime=6b314401&seqid=2437713507&uid=1471646695317&t=3&fs=bgct&ctype=huya_commserver&wsSecret=75c777aea4df24c7af1c43f9655c6c4c&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=i6fO-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="神探狄仁杰第一部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰1.png" group-title="剧集轮播",神探狄仁杰第一部
-https://ks-flv-web.yy.com/live/15013_xv_1354930934_1354930934_0_0_0-15013_xa_1354930934_1354930934_0_0_0-0-0-0-0-0-1798387401726582.flv?codec=orig&appid=15013&rts_tk=b15e1665265dd6da17e55e81475944c0&secret=346c8fc26e87a92884c94ff23d521229&t=1798389311&stream_key=15013_xv_1354930934_1354930934_0_0_0&r_stream_key=15013_xa_1354930934_1354930934_0_0_0&channelid=1354930934&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1354930934_1354930934_0_0_0-15013_xa_1354930934_1354930934_0_0_0-0-0-0-0-0-1798389843022073.flv?codec=orig&appid=15013&rts_tk=45ec3b59088bfef226f44b5852de088f&secret=41c395bec78a36dd66c7dc5c4a270680&t=1798391033&stream_key=15013_xv_1354930934_1354930934_0_0_0&r_stream_key=15013_xa_1354930934_1354930934_0_0_0&channelid=1354930934&line_seq=14&cp_id=1&mtk=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="神探狄仁杰第三部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰3.png" group-title="剧集轮播",神探狄仁杰第三部
-http://openhls-hw.douyucdn2.cn/live/6027991r3WG3qG0w.flv?txSecret=b4a3980944f5f06a8d34ac9968537afb&txTime=6b3157fb&token=cph-iosmpro-0-6027991-04fac084c2152b877cfe7b7bf18eab28&did=77294cf88507d9c6bc23b313571eac97&origin=dy&sid=439862774
+http://openhls-hw.douyucdn2.cn/live/6027991r3WG3qG0w.flv?txSecret=35e697051b7c0d95c8f50e8a4af3a60e&txTime=6b315ef4&token=cph-iosmpro-0-6027991-f4a3c6c4430149071449f384dd50e8cf&did=b2434157e38ac17f48f10da71cf7b325&origin=dy&sid=439862774
 #EXTINF:-1 tvg-name="神探狄仁杰第二部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰2.png" group-title="剧集轮播",神探狄仁杰第二部
-http://openhls-hw.douyucdn2.cn/live/12655359rFUUjw7R.flv?txSecret=ea7c1024049f3a7ef67466364574270c&txTime=6b315807&token=cph-iosmpro-0-12655359-08838955ca9c0dba22a3ac6af73eddf2&did=8b58658cff8ac2e6e45f0b386d404912&origin=dy&sid=439668413
+http://openhls-hw.douyucdn2.cn/live/12655359rFUUjw7R.flv?txSecret=30c27bc01e7f3d97b3c501e7dd734948&txTime=6b315ef0&token=cph-iosmpro-0-12655359-1bcd1385925e99fc6af45e92e8a889b5&did=272735220fc206bef8d1007593a27b3a&origin=dy&sid=439668413
 #EXTINF:-1 tvg-name="神雕侠侣" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神雕侠侣.png" group-title="剧集轮播",神雕侠侣
-http://39.173.33.2/al.flv.huya.com/src/1423787869-1423787869-6115122333796532224-2847699194-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666885&wsTime=6b313d13&seqid=1880093419&uid=1471646666885&txyp=o%3Afz6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1f5708c77c809cf67922b669169a62c2&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=zUdM-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423787869-1423787869-6115122333796532224-2847699194-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695278&wsTime=6b314400&seqid=2426558704&uid=1471646695278&txyp=o%3Afz6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c336d25ef4fccfa0759ca22e6e00f699&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=zUdM-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="笑傲江湖" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/笑傲江湖.png" group-title="剧集轮播",笑傲江湖
-http://36.158.230.86/al.flv.huya.com/src/1099531840869-1099531840869-86814573386006528-2199063805194-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666883&wsTime=6b313d13&seqid=1879941526&uid=1471646666883&t=3&fs=bgct&ctype=huya_commserver&wsSecret=7b24e729e02ff0c519a2dbb8d0bbe8ca&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9281&ali_pv=1798388653&ali_rs=5l4S-1798388711&ali_ts=1798388711&ali_g=m43
+http://36.158.230.86/al.flv.huya.com/src/1099531840869-1099531840869-86814573386006528-2199063805194-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695274&wsTime=6b314400&seqid=2424716412&uid=1471646695274&t=3&fs=bgct&ctype=huya_commserver&wsSecret=753928a6427b99eeed9639f846a45ce5&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9281&ali_pv=1798390337&ali_rs=5l4S-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="芈月传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",芈月传
-http://120.226.57.54/al.flv.huya.com/src/1423787884-1423787884-6115122398221041664-2847699224-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666927&wsTime=6b313d14&seqid=1892946820&uid=1471646666927&txyp=o%3Acs7%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=35774a3a41663a0465ae17c4b3f2a305&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7190&ali_pv=1798388653&ali_rs=jCak-1798388713&ali_ts=1798388713&ali_g=m43
+http://120.226.57.54/al.flv.huya.com/src/1423787884-1423787884-6115122398221041664-2847699224-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695328&wsTime=6b314401&seqid=2441152548&uid=1471646695328&txyp=o%3Acs7%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c4fc0bab9c73e5a1719c48f302fbb3e9&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7190&ali_pv=1798390337&ali_rs=jCak-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="西游记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="剧集轮播",西游记
-http://39.173.33.2/al.flv.huya.com/src/1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666910&wsTime=6b313d14&seqid=1890753930&uid=1471646666910&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d091c80ecb552bc40366541915c5465b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=OGcL-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531840937-1099531840937-86814865443782656-2199063805330-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695308&wsTime=6b314401&seqid=2434638057&uid=1471646695308&t=3&fs=bgct&ctype=huya_commserver&wsSecret=9322a1b6d665c79cb008ef5d5c729f10&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=OGcL-1798390485&ali_ts=1798390485&ali_g=m43
+#EXTINF:-1 tvg-name="西游记" tvg-logo="https://www.xn--rgv465a.top/tvlogo/西游记.png" group-title="剧集轮播",西游记
+http://69.30.245.51:88/applive/vlxyj.m3u8?u=216.167.120.98&t=1798390454&k=524d45978d4263c7f561cabe6c5f531b&a=cdnwh93
 #EXTINF:-1 tvg-name="西游记后传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/西游记后传.png" group-title="剧集轮播",西游记后传
-https://tx-flv-web.yy.com/live/15013_xv_1353392400_1353392400_0_0_0-15013_xa_1353392400_1353392400_0_0_0-0-0-0-0-0-1797973471156880.flv?codec=orig&appid=15013&rts_tk=93ef8f3ab07c6dbcc07b3ae5ea7012b6&secret=bce38d6e95714bb47baed89c89fa3f18&t=1798389312&stream_key=15013_xv_1353392400_1353392400_0_0_0&r_stream_key=15013_xa_1353392400_1353392400_0_0_0&channelid=1353392400&mtk=1&line_seq=10&cp_id=9&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://tx-flv-web.yy.com/live/15013_xv_1353392400_1353392400_0_0_0-15013_xa_1353392400_1353392400_0_0_0-0-0-0-0-0-1797973471156880.flv?codec=orig&appid=15013&rts_tk=aa2a73dfce598b4d219e4a4e35ba8fbf&secret=b37209cbeddd5717f84fd55744936d22&t=1798391084&stream_key=15013_xv_1353392400_1353392400_0_0_0&r_stream_key=15013_xa_1353392400_1353392400_0_0_0&channelid=1353392400&line_seq=10&cp_id=9&mtk=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="西游记续集" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/西游记续集.png" group-title="剧集轮播",西游记续集
-http://openhls-hw.douyucdn2.cn/live/3113309rSeGShEdh.flv?txSecret=6b08ffebbe6ee86478a9889c7c6fa6ce&txTime=6b3157eb&token=cph-iosmpro-0-3113309-c63a36212f5378c6eab799f85cdea44e&did=c54dd83a197c204972c64040deee4fda&origin=hw&sid=440070070
+http://openhls-hw.douyucdn2.cn/live/3113309rSeGShEdh.flv?txSecret=4fca7f8f8d7c8a264a027cea47c964c1&txTime=6b315ec2&token=cph-iosmpro-0-3113309-433880ef65f66686244fc60ba22dd2b0&did=902c1fedd7953285e7a7b7b7518eb071&origin=hw&sid=440070070
 #EXTINF:-1 tvg-name="铁齿铜牙纪晓岚" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/铁齿铜牙纪晓岚.png" group-title="剧集轮播",铁齿铜牙纪晓岚
-http://39.173.33.2/al.flv.huya.com/src/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666887&wsTime=6b313d13&seqid=1881155805&uid=1471646666887&txyp=o%3Ad2%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=bc8128ca5e6b0a7387363f38dc8521f5&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=i3sQ-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394565204-1394565204-5989611943319568384-2789253864-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695289&wsTime=6b314400&seqid=2430194561&uid=1471646695289&txyp=o%3Ad2%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f1fb0ab7c8888e8b06fc319f863ca56e&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=i3sQ-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="陈情令" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/陈情令.png" group-title="剧集轮播",陈情令
-http://39.173.33.2/al.flv.huya.com/src/1239543150218-1239543150218-11134998938774405120-2479086423892-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666897&wsTime=6b313d13&seqid=1882759638&uid=1471646666897&t=3&fs=bgct&ctype=huya_commserver&wsSecret=e8cc9fb15e6a597ad699d772190f6f0d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=tuE3-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150218-1239543150218-11134998938774405120-2479086423892-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695300&wsTime=6b314400&seqid=2432497142&uid=1471646695300&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a0ac55ecd3cde10848ece1b59e622f85&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=tuE3-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="隋唐英雄传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/隋唐英雄传.png" group-title="剧集轮播",隋唐英雄传
-https://ks-flv-web.yy.com/live/15013_xv_1352475619_1352475619_0_0_0-15013_xa_1352475619_1352475619_0_0_0-0-0-0-0-0-1797974159653110.flv?codec=orig&appid=15013&rts_tk=f0e7a3bae7520e79727acffdf97c2e24&secret=aea222416053dc7e189634c3c6f37ecc&t=1798389312&stream_key=15013_xv_1352475619_1352475619_0_0_0&r_stream_key=15013_xa_1352475619_1352475619_0_0_0&channelid=1352475619&cp_id=1&mtk=1&line_seq=14&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1352475619_1352475619_0_0_0-15013_xa_1352475619_1352475619_0_0_0-0-0-0-0-0-1797974159653110.flv?codec=orig&appid=15013&rts_tk=d684cfc2b6afc8c8fda5defcdd872913&secret=c9621d884ebd6c30f4def843b5d6987f&t=1798391084&stream_key=15013_xv_1352475619_1352475619_0_0_0&r_stream_key=15013_xa_1352475619_1352475619_0_0_0&channelid=1352475619&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="雪豹" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/雪豹.png" group-title="剧集轮播",雪豹
-http://39.173.33.2/al.flv.huya.com/src/1199638692722-1199638692722-5767355692218318848-2399277508900-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666881&wsTime=6b313d13&seqid=1879574347&uid=1471646666881&t=3&fs=bgct&ctype=huya_commserver&wsSecret=dbf31f9f2c040f75cc9bbe3dd3cd5760&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=9tLY-1798388711&ali_ts=1798388711&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199638692722-1199638692722-5767355692218318848-2399277508900-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695273&wsTime=6b314400&seqid=2424699493&uid=1471646695273&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c0d19d59cb1c4034ff4773dcc519e54a&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=9tLY-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" group-title="剧集轮播",鬼吹灯之云南虫谷
-http://39.173.33.2/al.flv.huya.com/src/1423782066-1423782066-6115097410101313536-2847687588-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666899&wsTime=6b313d13&seqid=1883325183&uid=1471646666899&t=3&fs=bgct&ctype=huya_commserver&wsSecret=206a49048095a2d4fe65ada9a0cccddd&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=hPXn-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423782066-1423782066-6115097410101313536-2847687588-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695298&wsTime=6b314400&seqid=2432085813&uid=1471646695298&t=3&fs=bgct&ctype=huya_commserver&wsSecret=228ebad08b36cf48305182a6c3c3ce4b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=hPXn-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="鬼吹灯之怒晴湘西" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/怒晴湘西.png" group-title="剧集轮播",鬼吹灯之怒晴湘西
-http://39.173.33.2/al.flv.huya.com/src/1524439836-1524439836-6547419240339603456-3049003128-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666894&wsTime=6b313d13&seqid=1882199406&uid=1471646666894&t=3&fs=bgct&ctype=huya_commserver&wsSecret=8182ef02e0031f496cc9485a043c5094&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=SBaG-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1524439836-1524439836-6547419240339603456-3049003128-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695292&wsTime=6b314400&seqid=2430892276&uid=1471646695292&t=3&fs=bgct&ctype=huya_commserver&wsSecret=2107ad3ba0fc7040660ecc74ce7992f5&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=SBaG-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="鬼吹灯之精绝古城" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/精绝古城.png" group-title="剧集轮播",鬼吹灯之精绝古城
-http://39.173.33.2/al.flv.huya.com/src/1423782025-1423782025-6115097234007654400-2847687506-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666893&wsTime=6b313d13&seqid=1881957749&uid=1471646666893&txyp=o%3Awzeic3%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c70ddf01d44992aa0300db1be63557dc&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=Py36-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423782025-1423782025-6115097234007654400-2847687506-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695293&wsTime=6b314400&seqid=2430964681&uid=1471646695293&txyp=o%3Awzeic3%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=417e36ded4cc425ded615106ec803a2f&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=Py36-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="鬼吹灯之龙岭迷窟" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/龙岭迷窟.png" group-title="剧集轮播",鬼吹灯之龙岭迷窟
-http://39.173.33.2/al.flv.huya.com/src/1239543150219-1239543150219-11134998943069372416-2479086423894-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666896&wsTime=6b313d13&seqid=1882657801&uid=1471646666896&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f2f0459d6a4a8968105d85408c6ebed4&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=NtF-1798388712&ali_ts=1798388712&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150219-1239543150219-11134998943069372416-2479086423894-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695297&wsTime=6b314400&seqid=2431481925&uid=1471646695297&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b2e2acec6c34501ea47a33831894a1eb&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=NtF-1798390484&ali_ts=1798390484&ali_g=m43
 #EXTINF:-1 tvg-name="倚天屠龙记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",倚天屠龙记
-http://39.173.33.2/al.flv.huya.com/src/1199561277686-1199561277686-5434860644379656192-2399122678828-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666949&wsTime=6b313d15&seqid=1896368064&uid=1471646666949&t=3&fs=bgct&ctype=huya_commserver&wsSecret=0b17f89c17c0fe62a0fbbe2deda2b252&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=5xhO-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199561277686-1199561277686-5434860644379656192-2399122678828-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695336&wsTime=6b314401&seqid=2442819223&uid=1471646695336&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d918c2da9b9a88c1a1e7bd6064a899f8&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=5xhO-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="刑事侦缉档案" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",刑事侦缉档案
-http://39.173.33.2/al.flv.huya.com/src/1239543150213-1239543150213-11134998917299568640-2479086423882-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666943&wsTime=6b313d15&seqid=1895608501&uid=1471646666943&t=3&fs=bgct&ctype=huya_commserver&wsSecret=78c91b793b17d91824a886852a419e86&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=w0gF-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150213-1239543150213-11134998917299568640-2479086423882-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695339&wsTime=6b314402&seqid=2443827514&uid=1471646695339&t=3&fs=bgct&ctype=huya_commserver&wsSecret=7f8e0f318c7c5be28eb4a9f1e4d61bf4&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=w0gF-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="创世纪" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",创世纪
-http://39.173.33.2/al.flv.huya.com/src/1239543150209-1239543150209-11134998900119699456-2479086423874-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666952&wsTime=6b313d15&seqid=1897154318&uid=1471646666952&t=3&fs=bgct&ctype=huya_commserver&wsSecret=4d5fbd085ab7e1b75db79bca32047630&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=47rO-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150209-1239543150209-11134998900119699456-2479086423874-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695349&wsTime=6b314402&seqid=2446194143&uid=1471646695349&t=3&fs=bgct&ctype=huya_commserver&wsSecret=3341a672f1a16a8b573973b02db44d20&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=47rO-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="大唐双龙传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",大唐双龙传
-http://36.131.173.11/al.flv.huya.com/src/1239543150206-1239543150206-11134998887234797568-2479086423868-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666936&wsTime=6b313d15&seqid=1894429662&uid=1471646666936&t=3&fs=bgct&ctype=huya_commserver&wsSecret=712d4809fb836f926751e2907def7626&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7098&ali_pv=1798388653&ali_rs=W8MN-1798388713&ali_ts=1798388713&ali_g=m43
+http://36.131.173.11/al.flv.huya.com/src/1239543150206-1239543150206-11134998887234797568-2479086423868-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695332&wsTime=6b314401&seqid=2441892368&uid=1471646695332&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f91f55430e1dedbc0087bbc148317c56&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7098&ali_pv=1798390337&ali_rs=W8MN-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="大时代" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",大时代
-http://39.173.33.2/al.flv.huya.com/src/1199563477578-1199563477578-5444309108574388224-2399127078612-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666954&wsTime=6b313d15&seqid=1897614813&uid=1471646666954&t=3&fs=bgct&ctype=huya_commserver&wsSecret=14e685bb477b281feefb6e43344979a3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=vS1o-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199563477578-1199563477578-5444309108574388224-2399127078612-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695351&wsTime=6b314402&seqid=2446565572&uid=1471646695351&t=3&fs=bgct&ctype=huya_commserver&wsSecret=cbf1b92de718d41398c99e79e35c040b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=vS1o-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="天龙八部" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",天龙八部
-https://ks-flv-web.yy.com/live/15013_xv_1351814644_1351814644_0_0_0-15013_xa_1351814644_1351814644_0_0_0-0-0-0-0-0-1797974231255315.flv?codec=orig&appid=15013&rts_tk=d361c414cf0e894a6b87d36a81085782&secret=04f2654a2bac6940190c20df14061046&t=1798389274&stream_key=15013_xv_1351814644_1351814644_0_0_0&r_stream_key=15013_xa_1351814644_1351814644_0_0_0&channelid=1351814644&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1351814644_1351814644_0_0_0-15013_xa_1351814644_1351814644_0_0_0-0-0-0-0-0-1797974231255315.flv?codec=orig&appid=15013&rts_tk=8cebc14b561299b42609bf1a661b0ebf&secret=3586caa067cf2486e2852fe229080978&t=1798391058&stream_key=15013_xv_1351814644_1351814644_0_0_0&r_stream_key=15013_xa_1351814644_1351814644_0_0_0&channelid=1351814644&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="妙手仁心" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",妙手仁心
-http://39.173.33.2/al.flv.huya.com/src/1239543150210-1239543150210-11134998904414666752-2479086423876-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666958&wsTime=6b313d15&seqid=1897780924&uid=1471646666958&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c240d96bf9f94a8fdacc9095e07cc824&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=ZUfT-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150210-1239543150210-11134998904414666752-2479086423876-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695347&wsTime=6b314402&seqid=2446132213&uid=1471646695347&t=3&fs=bgct&ctype=huya_commserver&wsSecret=6e51a1820a15d159badc4bca58761b38&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=ZUfT-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="寻秦记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",寻秦记
-http://39.173.33.2/al.flv.huya.com/src/1239543151747-1239543151747-11135005505779400704-2479086426950-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666934&wsTime=6b313d15&seqid=1893593921&uid=1471646666934&t=3&fs=bgct&ctype=huya_commserver&wsSecret=66470a1288ccc1e42ab36bac80d12987&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=BFWP-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543151747-1239543151747-11135005505779400704-2479086426950-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695323&wsTime=6b314401&seqid=2439407082&uid=1471646695323&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f988ac4502ab5dbeefafeeea25ffea25&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=BFWP-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",封神榜
-http://39.173.33.2/al.flv.huya.com/src/1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666937&wsTime=6b313d15&seqid=1894471409&uid=1471646666937&t=3&fs=bgct&ctype=huya_commserver&wsSecret=054ee09da176d7e5680290200134c7d6&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=A1S1-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150205-1239543150205-11134998882939830272-2479086423866-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695326&wsTime=6b314401&seqid=2440807464&uid=1471646695326&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f207969c5a10fd8f1456c9d936eb7c2c&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=A1S1-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="射雕英雄传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",射雕英雄传
-http://39.173.33.2/al.flv.huya.com/src/1199561240999-1199561240999-5434703074914467840-2399122605454-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666938&wsTime=6b313d15&seqid=1894719446&uid=1471646666938&t=3&fs=bgct&ctype=huya_commserver&wsSecret=ea268e9af59a3cc8aa908170dc1b0cdf&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=ddiA-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199561240999-1199561240999-5434703074914467840-2399122605454-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695334&wsTime=6b314401&seqid=2442342634&uid=1471646695334&t=3&fs=bgct&ctype=huya_commserver&wsSecret=af00d59cfc3cef34cc8d35e3f25f0560&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=ddiA-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="扫黄先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",扫黄先锋
-http://39.173.33.2/al.flv.huya.com/src/1239543150211-1239543150211-11134998908709634048-2479086423878-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666953&wsTime=6b313d15&seqid=1897252823&uid=1471646666953&t=3&fs=bgct&ctype=huya_commserver&wsSecret=f5ac831d72f4abecc235472b7455e457&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=966C-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150211-1239543150211-11134998908709634048-2479086423878-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695350&wsTime=6b314402&seqid=2446343806&uid=1471646695350&t=3&fs=bgct&ctype=huya_commserver&wsSecret=63e62e8d709819f6111634167f9d0ee3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=966C-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="无心法师" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",无心法师
-http://39.173.33.2/al.flv.huya.com/src/1239543153968-1239543153968-11135015044901765120-2479086431392-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666940&wsTime=6b313d15&seqid=1895293820&uid=1471646666940&t=3&fs=bgct&ctype=huya_commserver&wsSecret=8b94f1225b0a5c264ffba91b7b13de9d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=dpVa-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543153968-1239543153968-11135015044901765120-2479086431392-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695338&wsTime=6b314401&seqid=2443425101&uid=1471646695338&t=3&fs=bgct&ctype=huya_commserver&wsSecret=69644da1d3824859c5bda1a71123afe1&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=dpVa-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="楚汉骄雄" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",楚汉骄雄
-http://39.173.33.2/al.flv.huya.com/src/1239543150208-1239543150208-11134998895824732160-2479086423872-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666933&wsTime=6b313d15&seqid=1893462030&uid=1471646666933&t=3&fs=bgct&ctype=huya_commserver&wsSecret=8506935ed881652ca3dc889d582ea5d1&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=E5ZV-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150208-1239543150208-11134998895824732160-2479086423872-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695324&wsTime=6b314401&seqid=2439485329&uid=1471646695324&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1241448e1ab7b8fdbc461f0024b434b3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=E5ZV-1798390485&ali_ts=1798390485&ali_g=m43
 #EXTINF:-1 tvg-name="法政先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",法政先锋
-http://39.173.33.2/al.flv.huya.com/src/1199563486009-1199563486009-5444345319443660800-2399127095474-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666945&wsTime=6b313d15&seqid=1895784943&uid=1471646666945&t=3&fs=bgct&ctype=huya_commserver&wsSecret=bc73666edc4c183043254fb801cc4652&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=XjrM-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199563486009-1199563486009-5444345319443660800-2399127095474-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695344&wsTime=6b314402&seqid=2445142610&uid=1471646695344&t=3&fs=bgct&ctype=huya_commserver&wsSecret=ce224fb3e15af3714f871b4a9ac78f9b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=XjrM-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="洗冤录" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",洗冤录
-http://39.173.33.2/al.flv.huya.com/src/1239543150207-1239543150207-11134998891529764864-2479086423870-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666942&wsTime=6b313d15&seqid=1895587036&uid=1471646666942&t=3&fs=bgct&ctype=huya_commserver&wsSecret=933079a1c40ea3bea10beb2e29695869&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=T0XB-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150207-1239543150207-11134998891529764864-2479086423870-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695340&wsTime=6b314402&seqid=2444357140&uid=1471646695340&t=3&fs=bgct&ctype=huya_commserver&wsSecret=84ba14b804be604feacaf41447e50ccc&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=T0XB-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="神雕侠侣" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",神雕侠侣
-https://ks-flv-web.yy.com/live/15013_xv_1351762426_1351762426_0_0_0-15013_xa_1351762426_1351762426_0_0_0-0-0-0-0-0-1798210149963165.flv?codec=orig&appid=15013&rts_tk=f946896ab5cb5513062147cd60426dfc&secret=dab795c46885eb9a9748a3d091b2b494&t=1798389303&stream_key=15013_xv_1351762426_1351762426_0_0_0&r_stream_key=15013_xa_1351762426_1351762426_0_0_0&channelid=1351762426&line_seq=14&cp_id=1&mtk=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1351762426_1351762426_0_0_0-15013_xa_1351762426_1351762426_0_0_0-0-0-0-0-0-1798210149963165.flv?codec=orig&appid=15013&rts_tk=76c333f9ac19b710dded3c083b0793fb&secret=e2b41385eb383f1732b3d1fc8ad891a9&t=1798391084&stream_key=15013_xv_1351762426_1351762426_0_0_0&r_stream_key=15013_xa_1351762426_1351762426_0_0_0&channelid=1351762426&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="笑看风云" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",笑看风云
-http://39.173.33.2/al.flv.huya.com/src/1239543150214-1239543150214-11134998921594535936-2479086423884-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666957&wsTime=6b313d15&seqid=1897755178&uid=1471646666957&t=3&fs=bgct&ctype=huya_commserver&wsSecret=571c63d67cb117e534ba58fda357599d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=TLe5-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150214-1239543150214-11134998921594535936-2479086423884-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695354&wsTime=6b314402&seqid=2448274329&uid=1471646695354&t=3&fs=bgct&ctype=huya_commserver&wsSecret=76263eb0b9e9a033fab5982c797e0c6b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=TLe5-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="西游记2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",西游记2
-http://39.173.33.2/al.flv.huya.com/src/1239543150215-1239543150215-11134998925889503232-2479086423886-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666935&wsTime=6b313d15&seqid=1894393968&uid=1471646666935&t=3&fs=bgct&ctype=huya_commserver&wsSecret=6fe4afe75c6f6c74d206918cf3f7c956&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=YPZ5-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150215-1239543150215-11134998925889503232-2479086423886-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695330&wsTime=6b314401&seqid=2441439203&uid=1471646695330&t=3&fs=bgct&ctype=huya_commserver&wsSecret=46e0d5284cfbafd642f233d2acb2f770&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=YPZ5-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="谈判专家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",谈判专家
-https://tx-flv-web.yy.com/live/15013_xv_1382735560_1382735560_0_0_0-15013_xa_1382735560_1382735560_0_0_0-0-0-0-0-0-1798386767310887.flv?codec=orig&appid=15013&rts_tk=548b945d3d2536471c5ca842b4b41834&secret=75092254d7601ceb8ebba6e0def9df77&t=1798389282&stream_key=15013_xv_1382735560_1382735560_0_0_0&r_stream_key=15013_xa_1382735560_1382735560_0_0_0&channelid=1382735560&line_seq=10&cp_id=9&mtk=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://tx-flv-web.yy.com/live/15013_xv_1382735560_1382735560_0_0_0-15013_xa_1382735560_1382735560_0_0_0-0-0-0-0-0-1798386767310887.flv?codec=orig&appid=15013&rts_tk=11893fbcbcda8b792909c101c444797e&secret=0139d5930e4bfd1423ba85d529ac874b&t=1798391086&stream_key=15013_xv_1382735560_1382735560_0_0_0&r_stream_key=15013_xa_1382735560_1382735560_0_0_0&channelid=1382735560&mtk=1&line_seq=10&cp_id=9&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="野蛮亲家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",野蛮亲家
-http://117.135.242.105/al.flv.huya.com/src/1199563452505-1199563452505-5444201420859375616-2399127028466-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666955&wsTime=6b313d15&seqid=1897629128&uid=1471646666955&txyp=o%3Ahaeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a8e8dd0806a9e5df9d28573e01898d45&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9403&ali_pv=1798388653&ali_rs=SwkQ-1798388713&ali_ts=1798388713&ali_g=m43
+http://117.135.242.105/al.flv.huya.com/src/1199563452505-1199563452505-5444201420859375616-2399127028466-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695352&wsTime=6b314402&seqid=2446876646&uid=1471646695352&txyp=o%3Ahaeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=68080f4a497e93c772ccbc708ef1409d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9403&ali_pv=1798390337&ali_rs=SwkQ-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="金枝欲孽" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",金枝欲孽
-http://39.173.33.2/al.flv.huya.com/src/1239543150203-1239543150203-11134998874349895680-2479086423862-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666951&wsTime=6b313d15&seqid=1897086793&uid=1471646666951&t=3&fs=bgct&ctype=huya_commserver&wsSecret=40f509d1c0fe6e954fd35a74e54f179b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=LZLD-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150203-1239543150203-11134998874349895680-2479086423862-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695348&wsTime=6b314402&seqid=2446163719&uid=1471646695348&t=3&fs=bgct&ctype=huya_commserver&wsSecret=bb7122274794d404734bf582b2852148&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=LZLD-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="鉴证实录" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",鉴证实录
-http://39.173.33.2/al.flv.huya.com/src/1199563478867-1199563478867-5444314644787232768-2399127081190-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666950&wsTime=6b313d15&seqid=1896653278&uid=1471646666950&t=3&fs=bgct&ctype=huya_commserver&wsSecret=6450a055aee4e7c50fc61aec1be79ea7&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=PAcF-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199563478867-1199563478867-5444314644787232768-2399127081190-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695343&wsTime=6b314402&seqid=2444782061&uid=1471646695343&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b863e15887132b2e4af43257ade6dd0d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=PAcF-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="陀枪师姐" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",陀枪师姐
-http://39.173.33.2/al.flv.huya.com/src/1239543150212-1239543150212-11134998913004601344-2479086423880-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666948&wsTime=6b313d15&seqid=1896184857&uid=1471646666948&t=3&fs=bgct&ctype=huya_commserver&wsSecret=8a4ba5ba370ac62b0b24fa3ebd8033b9&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=JeDl-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543150212-1239543150212-11134998913004601344-2479086423880-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695341&wsTime=6b314402&seqid=2444491034&uid=1471646695341&t=3&fs=bgct&ctype=huya_commserver&wsSecret=4015ac54d4e2bc317b61a1814991fb40&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=JeDl-1798390486&ali_ts=1798390486&ali_g=m43
 #EXTINF:-1 tvg-name="鹿鼎记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" group-title="港剧轮播",鹿鼎记
-http://39.173.33.2/al.flv.huya.com/src/1199560556212-1199560556212-5431761937144741888-2399121235880-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666941&wsTime=6b313d15&seqid=1895459887&uid=1471646666941&t=3&fs=bgct&ctype=huya_commserver&wsSecret=42a4607965e05aea356a516735971055&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=VSUh-1798388713&ali_ts=1798388713&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1199560556212-1199560556212-5431761937144741888-2399121235880-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695331&wsTime=6b314401&seqid=2441582236&uid=1471646695331&t=3&fs=bgct&ctype=huya_commserver&wsSecret=823c89405d1ed8d2e617e0d919302c85&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=VSUh-1798390486&ali_ts=1798390486&ali_g=m43
+#EXTINF:-1 tvg-name="冰冰影剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",冰冰影剧
+http://openhls-hw.douyucdn2.cn/live/74374rrkt3NTzPpy.flv?txSecret=06c6831476af01ae4597928a8b140f03&txTime=6b315eca&token=cph-iosmpro-0-74374-8f37f54dd5d2a626ed8bf2567dac9f86&did=69283bf34c163894f7bffb2033839a79&origin=dy&sid=438875353
+#EXTINF:-1 tvg-name="刀刀影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",刀刀影院
+http://openhls-hw.douyucdn2.cn/live/747764rK1eccad1m.flv?txSecret=29c991ae90f5a5595441d6a91a9419cd&txTime=6b315ef4&token=cph-iosmpro-0-747764-f0a4f37b140fabb1ffedfe23d4505eb6&did=7e03133fbeda80f4cd7fd36161aad30d&origin=dy&sid=438939146
 #EXTINF:-1 tvg-name="刘德华电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",刘德华电影
-http://39.173.33.2/al.flv.huya.com/src/1394575547-1394575547-5989656366166310912-2789274550-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666820&wsTime=6b313d11&seqid=1858445701&uid=1471646666820&t=3&fs=bgct&ctype=huya_commserver&wsSecret=956afd14d8da9947ef53a05319716fe7&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=vJFm-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575547-1394575547-5989656366166310912-2789274550-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695219&wsTime=6b3143fe&seqid=2407351678&uid=1471646695219&t=3&fs=bgct&ctype=huya_commserver&wsSecret=7646be92845e4fa928c9fec06b64a2de&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=vJFm-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="功夫电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",功夫电影
-http://120.226.57.2/al.flv.huya.com/src/1448738174-1448738174-6222283077796757504-2847699112-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666847&wsTime=6b313d12&seqid=1867447670&uid=1471646666847&t=3&fs=bgct&ctype=huya_commserver&wsSecret=93a6986c56f1b7c5b4db8406f7dbd010&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7190&ali_pv=1798388653&ali_rs=o9tO-1798388710&ali_ts=1798388710&ali_g=m43
+http://120.226.57.2/al.flv.huya.com/src/1448738174-1448738174-6222283077796757504-2847699112-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695238&wsTime=6b3143fe&seqid=2411562283&uid=1471646695238&t=3&fs=bgct&ctype=huya_commserver&wsSecret=ddfef62a351fdfa608d14f13487e542c&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn7190&ali_pv=1798390337&ali_rs=o9tO-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="华语影视" tvg-logo="https://live.fanmingming.cn/tv/华语影视.png" group-title="影视轮播",华语影视
+http://openhls-hw.douyucdn2.cn/live/3928r9p0BHMDG.flv?txSecret=57ea39429dfb56919dc77e3061a3f00d&txTime=6b315ec8&token=cph-iosmpro-0-3928-b3fe004bc0d7fd9f90749e9ceb09e0d5&did=e54f7be9e82b70b91b40495a5b4a8e12&origin=dy&sid=439972584
 #EXTINF:-1 tvg-name="古天乐电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",古天乐电影
-http://223.111.31.176/al.flv.huya.com/src/1239543150751-1239543150751-11135001227991973888-2479086424958-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666822&wsTime=6b313d11&seqid=1858892427&uid=1471646666822&t=3&fs=bgct&ctype=huya_commserver&wsSecret=713f5b6f3c25378d880f8af508e04e5e&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn8009&ali_pv=1798388653&ali_rs=8U5u-1798388709&ali_ts=1798388709&ali_g=m43
+http://223.111.31.176/al.flv.huya.com/src/1239543150751-1239543150751-11135001227991973888-2479086424958-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695224&wsTime=6b3143fe&seqid=2407861355&uid=1471646695224&t=3&fs=bgct&ctype=huya_commserver&wsSecret=19e9fc74893b62845184cbc6ba6b1774&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn8009&ali_pv=1798390337&ali_rs=8U5u-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="古装武侠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",古装武侠
+http://openhls-hw.douyucdn2.cn/live/2793084r4fIidWCH.flv?txSecret=6b49652ba4a8f20dde7d3539cad0e0f1&txTime=6b315ef5&token=cph-iosmpro-0-2793084-f5b8bef70bca6820c7d901089d4e93b8&did=76fb902d72980ba3f8d5c04192bbcb16&origin=hw&sid=440052561
 #EXTINF:-1 tvg-name="周星驰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",周星驰电影
-http://39.173.33.2/al.flv.huya.com/src/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666817&wsTime=6b313d11&seqid=1857763150&uid=1471646666817&txyp=o%3An4%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1337ffd92589275da6cffd20ee415464&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=yNIT-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575534-1394575534-5989656310331736064-2789274524-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695229&wsTime=6b3143fe&seqid=2408578400&uid=1471646695229&txyp=o%3An4%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=dbe1eed79a33a4151a022193dc7787c8&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=yNIT-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="宇宙科幻合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",宇宙科幻合集
-http://117.162.32.44/al.flv.huya.com/src/1448731701-1448731701-6222255276473450496-2789274560-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666856&wsTime=6b313d12&seqid=1868899686&uid=1471646666856&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=3ffae0e34a853fb3fbdca49a2188297d&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9665&ali_pv=1798388653&ali_rs=yrCM-1798388710&ali_ts=1798388710&ali_g=m43
+http://117.162.32.44/al.flv.huya.com/src/1448731701-1448731701-6222255276473450496-2789274560-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695261&wsTime=6b3143ff&seqid=2420049006&uid=1471646695261&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=aeabc120d71dfcd0affe2a9856b1cbc9&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9665&ali_pv=1798390337&ali_rs=yrCM-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="强森电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",强森电影
-http://39.173.33.2/al.flv.huya.com/src/1099531752774-1099531752774-86436208242065408-2199063629004-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666842&wsTime=6b313d12&seqid=1866197784&uid=1471646666842&txyp=o%3An6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=cff8785d0fd77411a698efae146b49c3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=OTug-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531752774-1099531752774-86436208242065408-2199063629004-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695232&wsTime=6b3143fe&seqid=2409157174&uid=1471646695232&txyp=o%3An6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=14dde3fbc982694411f1419a08fe913b&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=OTug-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="怪兽电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",怪兽电影
-http://39.173.33.2/al.flv.huya.com/src/1099531752770-1099531752770-86436191062196224-2199063628996-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666849&wsTime=6b313d12&seqid=1868237645&uid=1471646666849&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d55016817faa9576635b48a6caabc9e2&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=P2Ye-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531752770-1099531752770-86436191062196224-2199063628996-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695246&wsTime=6b3143ff&seqid=2415473774&uid=1471646695246&txyp=o%3Awx92%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=aa9c2ce882dde22b26f5edd9b575df71&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=P2Ye-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="成龙电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",成龙电影
-http://39.173.33.2/al.flv.huya.com/src/1394565191-1394565191-5989611887484993536-2789253838-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666824&wsTime=6b313d11&seqid=1859157853&uid=1471646666824&t=3&fs=bgct&ctype=huya_commserver&wsSecret=909196af96ad941f2d3b2a110ab15ca9&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=3qef-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394565191-1394565191-5989611887484993536-2789253838-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695225&wsTime=6b3143fe&seqid=2408020813&uid=1471646695225&t=3&fs=bgct&ctype=huya_commserver&wsSecret=02a0a84bbe3b5c403be8c116b7a130ad&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=3qef-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="战争电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",战争电影
-http://36.158.230.66/al.flv.huya.com/src/1099531752768-1099531752768-86436182472261632-2199063628992-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666855&wsTime=6b313d12&seqid=1868646830&uid=1471646666855&txyp=o%3Atzeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b4e044f5db92e3a9f3c3e7e72cb2c5d0&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9281&ali_pv=1798388653&ali_rs=dJuS-1798388710&ali_ts=1798388710&ali_g=m43
+http://36.158.230.66/al.flv.huya.com/src/1099531752768-1099531752768-86436182472261632-2199063628992-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695254&wsTime=6b3143ff&seqid=2419108201&uid=1471646695254&txyp=o%3Atzeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=7053fc3013042b78f0c9a06d787f9b6c&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9281&ali_pv=1798390337&ali_rs=dJuS-1798390483&ali_ts=1798390483&ali_g=m43
+#EXTINF:-1 tvg-name="斗鱼MTV3" tvg-logo="https://live.fanmingming.cn/tv/斗鱼MTV3.png" group-title="影视轮播",斗鱼MTV3
+http://openhls-hw.douyucdn2.cn/live/17732rtara_2000.m3u8?txSecret=a4e9f147a6706e466ea29ffffe6e1106&txTime=6b315eca&token=h5-douyu-0-17732-2476598d7eb7dd1985ef99a7784c1901&did=10000000000000000000000000001501&origin=hw&sid=439904091
+#EXTINF:-1 tvg-name="斗鱼书画1" tvg-logo="https://live.fanmingming.cn/tv/斗鱼书画1.png" group-title="影视轮播",斗鱼书画1
+http://openhls-hw.douyucdn2.cn/live/10633755rq2159mM_2000.m3u8?txSecret=32aad6b7939a4a7a61f173aa05dcb64c&txTime=6b315ecb&token=h5-douyu-0-10633755-cd4a32042b3a803c2c6e92b7b785027a&did=10000000000000000000000000001501&origin=hw&sid=440168788
+#EXTINF:-1 tvg-name="斗鱼书画2" tvg-logo="https://live.fanmingming.cn/tv/斗鱼书画2.png" group-title="影视轮播",斗鱼书画2
+http://openhls-hw.douyucdn2.cn/live/10633758r88Hi0P1_2000.m3u8?txSecret=56c64f616efac731b5bb3df3481c3db9&txTime=6b315ec9&token=h5-douyu-0-10633758-0b45c638c6805afdd0bc5360d9a947ab&did=10000000000000000000000000001501&origin=hw&sid=440168717
+#EXTINF:-1 tvg-name="斗鱼体育2" tvg-logo="https://live.fanmingming.cn/tv/斗鱼体育2.png" group-title="影视轮播",斗鱼体育2
+http://openhls-hw.douyucdn2.cn/live/9170147rL6FRFzyI_2000.m3u8?txSecret=95380042725357d6067ee66064abf21f&txTime=6b315eca&token=h5-douyu-0-9170147-2098132490457f56622be28431299724&did=10000000000000000000000000001501&origin=hw&sid=438980618
+#EXTINF:-1 tvg-name="斗鱼影评HD2" tvg-logo="https://live.fanmingming.cn/tv/斗鱼影评HD2.png" group-title="影视轮播",斗鱼影评HD2
+http://openhls-hw.douyucdn2.cn/live/10240495r5TmaLjz_2000.m3u8?txSecret=56f2f67f0056ba7439c65a39a4018560&txTime=6b315d87&token=h5-douyu-0-10240495-2b9430b402a547e0d73515de1075528a&did=10000000000000000000000000001501&origin=hw&sid=440170130
+#EXTINF:-1 tvg-name="斗鱼影评HD4" tvg-logo="https://live.fanmingming.cn/tv/斗鱼影评HD4.png" group-title="影视轮播",斗鱼影评HD4
+http://openhls-hw.douyucdn2.cn/live/4258555r3isvDdlq_2000.m3u8?txSecret=733cb7b48fdde48640e72b4c5957f1d9&txTime=6b315d5c&token=h5-douyu-0-4258555-5b8570ff0c45c25aace0796c2f5bd495&did=10000000000000000000000000001501&origin=hw&sid=439024909
+#EXTINF:-1 tvg-name="斗鱼电视剧25" tvg-logo="https://live.fanmingming.cn/tv/斗鱼电视剧25.png" group-title="影视轮播",斗鱼电视剧25
+http://openhls-hw.douyucdn2.cn/live/7623292r9BpYOpEd_2000.m3u8?txSecret=edeb266ccd2d5a6a72c723de233e5c5b&txTime=6b315ddc&token=h5-douyu-0-7623292-3524bb6add59eda49f329f8fe0af7c6b&did=10000000000000000000000000001501&origin=hw&sid=439494187
 #EXTINF:-1 tvg-name="末日电影合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",末日电影合集
-https://ks-flv-web.yy.com/live/15013_xv_1354889019_1354889019_0_0_0-15013_xa_1354889019_1354889019_0_0_0-0-0-0-0-0-1798382837382453.flv?codec=orig&appid=15013&rts_tk=eb34966a002ad4ba1001bf1ef3f538cb&secret=dadb5bcd6e8c2ca3620da37fa5eabee9&t=1798389262&stream_key=15013_xv_1354889019_1354889019_0_0_0&r_stream_key=15013_xa_1354889019_1354889019_0_0_0&channelid=1354889019&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
+https://ks-flv-web.yy.com/live/15013_xv_1354889019_1354889019_0_0_0-15013_xa_1354889019_1354889019_0_0_0-0-0-0-0-0-1798390112341954.flv?codec=orig&appid=15013&rts_tk=75f7abb275a4825ab01d54d5f7b7f658&secret=c9cbf97c7b66048fb60ec5a0b715a956&t=1798391065&stream_key=15013_xv_1354889019_1354889019_0_0_0&r_stream_key=15013_xa_1354889019_1354889019_0_0_0&channelid=1354889019&mtk=1&line_seq=14&cp_id=1&rts=1&ctx=eyJydHNfYXV0aCI6MiwiZGVmX3Bhc3MiOjF9&r=enter
 #EXTINF:-1 tvg-name="李连杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",李连杰电影
-http://39.173.33.2/al.flv.huya.com/src/1394565196-1394565196-5989611908959830016-2789253848-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666829&wsTime=6b313d11&seqid=1861254229&uid=1471646666829&txyp=o%3Awx6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=44415fa2f58fef5d51074b800aad1f55&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=hyYi-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394565196-1394565196-5989611908959830016-2789253848-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695227&wsTime=6b3143fe&seqid=2408342853&uid=1471646695227&txyp=o%3Awx6%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=dc527c57d13c7c31c4264aa34f157a84&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=hyYi-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="林正英电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",林正英电影
-http://39.173.33.2/al.flv.huya.com/src/1394575543-1394575543-5989656348986441728-2789274542-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666819&wsTime=6b313d11&seqid=1858105669&uid=1471646666819&txyp=o%3Atzeic1lt%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=c7211b71960e2c994759a9092c4339ba&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=viK2-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575543-1394575543-5989656348986441728-2789274542-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695221&wsTime=6b3143fe&seqid=2407522114&uid=1471646695221&txyp=o%3Atzeic1lt%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a77dad75032e9a0e4293051f85601ceb&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=viK2-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="枪战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",枪战电影
-http://39.173.33.2/al.flv.huya.com/src/1099531752772-1099531752772-86436199652130816-2199063629000-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666858&wsTime=6b313d12&seqid=1869714142&uid=1471646666858&txyp=o%3Anceic2%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=a3a694a73278c73a3dae08fb8e710d16&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=3Qol-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531752772-1099531752772-86436199652130816-2199063629000-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695259&wsTime=6b3143ff&seqid=2419476028&uid=1471646695259&txyp=o%3Anceic2%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d1547948b6f744822e9196f2d9332948&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=3Qol-1798390483&ali_ts=1798390483&ali_g=m43
+#EXTINF:-1 tvg-name="橙记港剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",橙记港剧
+http://openhls-hw.douyucdn2.cn/live/4549169rvoAWtxbp.flv?txSecret=bbc8f1ea2c9c3bd48f032728e6f28d3b&txTime=6b315eee&token=cph-iosmpro-0-4549169-c1e96008be59f19d791e749fc098125f&did=72c5bed5cf6380f7580ea4e7e58b2d1f&origin=dy&sid=436496465
 #EXTINF:-1 tvg-name="武侠电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",武侠电影
-http://36.131.175.51/al.flv.huya.com/src/1394575551-1394575551-5989656383346180096-2789274558-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666853&wsTime=6b313d12&seqid=1868421223&uid=1471646666853&txyp=o%3Aq5%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=0d1c83d567e739700431b3be8005b0b0&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9656&ali_pv=1798388653&ali_rs=UEuV-1798388710&ali_ts=1798388710&ali_g=m43
+http://36.131.175.51/al.flv.huya.com/src/1394575551-1394575551-5989656383346180096-2789274558-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695247&wsTime=6b3143ff&seqid=2415811772&uid=1471646695247&txyp=o%3Aq5%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=856df8076baaf55238c5e98ac3f01c30&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn9656&ali_pv=1798390337&ali_rs=UEuV-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="沈腾电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",沈腾电影
-http://39.173.33.2/al.flv.huya.com/src/1524418085-1524418085-6547325820505948160-3048959626-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666840&wsTime=6b313d12&seqid=1864565030&uid=1471646666840&t=3&fs=bgct&ctype=huya_commserver&wsSecret=5cb655372f258b60b29f038f51dd0d00&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=mX1L-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1524418085-1524418085-6547325820505948160-3048959626-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695231&wsTime=6b3143fe&seqid=2408732360&uid=1471646695231&t=3&fs=bgct&ctype=huya_commserver&wsSecret=538ce9d9d90bb0aded9bc6548e1f9502&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=mX1L-1798390482&ali_ts=1798390482&ali_g=m43
+#EXTINF:-1 tvg-name="热门港剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",热门港剧
+http://openhls-hw.douyucdn2.cn/live/5522351rB7492S0D.flv?txSecret=538a5b5ec383abb15b2d104564b09bef&txTime=6b315ed3&token=cph-iosmpro-0-5522351-4279c7b355b913aff20d586c50bbd651&did=8497944d59e0c3345f5f8a0e909b62f4&origin=dy&sid=438129719
 #EXTINF:-1 tvg-name="狄仁杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",狄仁杰电影
-http://39.173.33.2/al.flv.huya.com/src/1239543153965-1239543153965-11135015032016863232-2479086431386-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666854&wsTime=6b313d12&seqid=1868465161&uid=1471646666854&t=3&fs=bgct&ctype=huya_commserver&wsSecret=96e165fcf1199c0f5e8a5e8effd63769&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=LTMA-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1239543153965-1239543153965-11135015032016863232-2479086431386-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695258&wsTime=6b3143ff&seqid=2419386989&uid=1471646695258&t=3&fs=bgct&ctype=huya_commserver&wsSecret=3aaa86ec657e594f6b8f5aac16bfd158&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=LTMA-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="玄幻电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",玄幻电影
-http://39.173.33.2/al.flv.huya.com/src/1394575536-1394575536-5989656318921670656-2789274528-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666851&wsTime=6b313d12&seqid=1868328682&uid=1471646666851&t=3&fs=bgct&ctype=huya_commserver&wsSecret=19fff3ce20ab7746ad58297997cc7ac7&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=o922-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575536-1394575536-5989656318921670656-2789274528-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695253&wsTime=6b3143ff&seqid=2418920584&uid=1471646695253&t=3&fs=bgct&ctype=huya_commserver&wsSecret=09c542ee44cd477faccca9d4eb40f408&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=o922-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="王晶电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",王晶电影
-http://39.173.33.2/al.flv.huya.com/src/1524434111-1524434111-6547394651651833856-3048991678-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666844&wsTime=6b313d12&seqid=1866702193&uid=1471646666844&t=3&fs=bgct&ctype=huya_commserver&wsSecret=72d0cada52bad194a18c504ae0b76a92&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=YNWh-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1524434111-1524434111-6547394651651833856-3048991678-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695237&wsTime=6b3143fe&seqid=2411241012&uid=1471646695237&t=3&fs=bgct&ctype=huya_commserver&wsSecret=47c53257969038eb4c6a681a57e969e3&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=YNWh-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="甄子丹电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",甄子丹电影
-http://39.173.33.2/al.flv.huya.com/src/1423787820-1423787820-6115122123343134720-2847699096-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666831&wsTime=6b313d11&seqid=1861341683&uid=1471646666831&t=3&fs=bgct&ctype=huya_commserver&wsSecret=b9d7b9dff2497c34c94c0651f7cdabbc&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=yLE3-1798388709&ali_ts=1798388709&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1423787820-1423787820-6115122123343134720-2847699096-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695228&wsTime=6b3143fe&seqid=2408414519&uid=1471646695228&t=3&fs=bgct&ctype=huya_commserver&wsSecret=59b1fd3d26c735f874888953ebcbee17&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=yLE3-1798390482&ali_ts=1798390482&ali_g=m43
 #EXTINF:-1 tvg-name="罪犯电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",罪犯电影
-http://39.173.33.2/al.flv.huya.com/src/1423787865-1423787865-6115122316616663040-2847699186-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666850&wsTime=6b313d12&seqid=1868237254&uid=1471646666850&t=3&fs=bgct&ctype=huya_commserver&wsSecret=537a2f93c410faa8b1459de2ddbe753a&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=C0GF-1798388710&ali_ts=1798388710&ali_g=m43
+http://183.201.251.2/al.flv.huya.com/src/1423787865-1423787865-6115122316616663040-2847699186-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695256&wsTime=6b3143ff&seqid=2419245533&uid=1471646695256&t=3&fs=bgct&ctype=huya_commserver&wsSecret=1d2a5d2b7ca392a638ed3eca1d915928&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn8771&ali_pv=1798390337&ali_rs=xloW-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="谍战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",谍战电影
-http://39.173.33.2/al.flv.huya.com/src/1099531752778-1099531752778-86436225421934592-2199063629012-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666852&wsTime=6b313d12&seqid=1868377926&uid=1471646666852&txyp=o%3Aqzeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=63d4b30b9a46fc43acec484af77d19cd&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=V6Ag-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1099531752778-1099531752778-86436225421934592-2199063629012-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695257&wsTime=6b3143ff&seqid=2419348215&uid=1471646695257&txyp=o%3Aqzeic1%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d11dc280d7096637084b2b00f75cd099&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=V6Ag-1798390483&ali_ts=1798390483&ali_g=m43
+#EXTINF:-1 tvg-name="贝爷求生" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",贝爷求生
+http://openhls-hw.douyucdn2.cn/live/9661369r8WkmAoq3.flv?txSecret=c9627d17b7378b8d49b7ca5a8a094190&txTime=6b315ef4&token=cph-iosmpro-0-9661369-e607b8f30d7b369e117121ed5da86714&did=c5a32eb8dfb26ad0c963f937622efea1&origin=hw&sid=440056338
 #EXTINF:-1 tvg-name="贺岁电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",贺岁电影
-http://39.173.33.2/al.flv.huya.com/src/1524418118-1524418118-6547325962239868928-3048959692-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666848&wsTime=6b313d12&seqid=1867811552&uid=1471646666848&t=3&fs=bgct&ctype=huya_commserver&wsSecret=e67110fb472b9fbdc9f68aa70bc2b083&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=9TFS-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1524418118-1524418118-6547325962239868928-3048959692-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695244&wsTime=6b3143ff&seqid=2415082722&uid=1471646695244&t=3&fs=bgct&ctype=huya_commserver&wsSecret=5ac8cdbe5c95781fc07cdaaa57cfdb0e&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=9TFS-1798390483&ali_ts=1798390483&ali_g=m43
+#EXTINF:-1 tvg-name="邵氏影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视轮播",邵氏影院
+http://openhls-hw.douyucdn2.cn/live/4246519rqGExuAwl.flv?txSecret=1ac39f8808bfe4e3d3025ac7c6d29d95&txTime=6b315ec2&token=cph-iosmpro-0-4246519-dc97a53ab5871633d49f3849b5f49183&did=cc13d196c9c644bb5060172d98ef8c64&origin=dy&sid=440070326
 #EXTINF:-1 tvg-name="金庸武侠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",金庸武侠
-http://39.173.33.2/al.flv.huya.com/src/1394575562-1394575562-5989656430590820352-2789274580-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666846&wsTime=6b313d12&seqid=1867289483&uid=1471646666846&txyp=o%3Ahfeic12%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=5bd3dba1b647d108a3a357d2ee259521&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=uOEG-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1394575562-1394575562-5989656430590820352-2789274580-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695239&wsTime=6b3143fe&seqid=2412298864&uid=1471646695239&txyp=o%3Ahfeic12%3B&t=3&fs=bgct&ctype=huya_commserver&wsSecret=d488708412d19e1534446092dbea2191&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=uOEG-1798390483&ali_ts=1798390483&ali_g=m43
 #EXTINF:-1 tvg-name="黄渤电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视轮播",黄渤电影
-http://39.173.33.2/al.flv.huya.com/src/1448737849-1448737849-6222281681932386304-2847687520-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646666839&wsTime=6b313d12&seqid=1864348299&uid=1471646666839&t=3&fs=bgct&ctype=huya_commserver&wsSecret=eb291eaac7c6aca18c8cbe5d847a57bd&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798388653&ali_rs=CONB-1798388710&ali_ts=1798388710&ali_g=m43
+http://39.173.33.2/al.flv.huya.com/src/1448737849-1448737849-6222281681932386304-2847687520-10057-A-0-1.flv?ver=1&ratio=0&uuid=1471646695230&wsTime=6b3143fe&seqid=2408735203&uid=1471646695230&t=3&fs=bgct&ctype=huya_commserver&wsSecret=2705347ad4e1c8c97665d8024a853b9f&ali_302c=701&ali_dispatch_cold_stream=on&ali_redirect_ex_hot=66666001&ali_stream_type=01&ali_orig_station=cn7345&ali_st=cn6027&ali_pv=1798390337&ali_rs=CONB-1798390482&ali_ts=1798390482&ali_g=m43
