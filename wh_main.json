@@ -17,18 +17,6 @@
    "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaoma.json"
   },
   {
-   "name": "小盒子单仓",
-   "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaohezi.json"
-  },
-  {
-   "name": "4K小盒子",
-   "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaohezi4k.json"
-  },
-  {
-   "name": "俊佬",
-   "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_junlao.json"
-  },
-  {
    "name": "高天流云",
    "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_gaotian.json"
   },
@@ -37,20 +25,12 @@
    "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_citong.json"
   },
   {
-   "name": "喵喵",
-   "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_miaomiao.json"
-  },
-  {
    "name": "小鱼",
    "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaoyu.json"
   },
   {
    "name": "ttkx",
    "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_ttkx.json"
-  },
-  {
-   "name": "月光宝盒",
-   "url": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_ygbh.json"
   },
   {
    "name": "菜妮丝",
