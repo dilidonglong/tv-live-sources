@@ -1,60 +1,8 @@
 {
   "storeHouse": [
     {
-      "sourceName": "肥猫",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_feimao.json"
-    },
-    {
-      "sourceName": "王二小",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_wangerxiao.json"
-    },
-    {
-      "sourceName": "老刘备",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_laoliubei.json"
-    },
-    {
-      "sourceName": "小马",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaoma.json"
-    },
-    {
-      "sourceName": "小盒子单仓",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaohezi.json"
-    },
-    {
-      "sourceName": "4K小盒子",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaohezi4k.json"
-    },
-    {
-      "sourceName": "俊佬",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_junlao.json"
-    },
-    {
-      "sourceName": "高天流云",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_gaotian.json"
-    },
-    {
-      "sourceName": "刺桐娱乐",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_citong.json"
-    },
-    {
-      "sourceName": "喵喵",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_miaomiao.json"
-    },
-    {
-      "sourceName": "小鱼",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_xiaoyu.json"
-    },
-    {
-      "sourceName": "ttkx",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_ttkx.json"
-    },
-    {
-      "sourceName": "月光宝盒",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_ygbh.json"
-    },
-    {
-      "sourceName": "菜妮丝",
-      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_cainisi.json"
+      "sourceName": "★精选接口合集(14个)",
+      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_main.json"
     },
     {
       "sourceName": "拾光多仓",
@@ -67,6 +15,10 @@
     {
       "sourceName": "聚合·每日多仓",
       "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_juhe.json"
+    },
+    {
+      "sourceName": "每日多仓·备线",
+      "sourceUrl": "https://cdn.jsdelivr.net/gh/dilidonglong/tv-live-sources@main/wh_juhe2.json"
     }
   ]
 }
