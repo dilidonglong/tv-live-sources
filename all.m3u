@@ -1331,6 +1331,116 @@ https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1da
 https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-name="FNNプライムオンライン" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png" group-title="日本",FNNプライムオンライン
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="ぴあ落語ざんまい (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_jpthp.png" group-title="日本",ぴあ落語ざんまい (FAST)
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 tvg-name="キャンプ・アウトドア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_camng.png" group-title="日本",キャンプ・アウトドア (FAST)
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 tvg-name="今日のごはんなに? (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_travl.png" group-title="日本",今日のごはんなに? (FAST)
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 tvg-name="観るたび (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_recip.png" group-title="日本",観るたび (FAST)
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-name="ビジネス・プレミアム (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_busns.png" group-title="日本",ビジネス・プレミアム (FAST)
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 tvg-name="エンタメニュース (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_entns.png" group-title="日本",エンタメニュース (FAST)
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 tvg-name="東海ロキポ (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_tokai.png" group-title="日本",東海ロキポ (FAST)
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 tvg-name="囲碁・将棋ライト (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_goshogi.png" group-title="日本",囲碁・将棋ライト (FAST)
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 tvg-name="LeminoTV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/leminotv.png" group-title="日本",LeminoTV (FAST)
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 tvg-name="韓流チャンネル (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_krdrm.png" group-title="日本",韓流チャンネル (FAST)
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+#EXTINF:-1 tvg-name="時代劇TV (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_samri.png" group-title="日本",時代劇TV (FAST)
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 tvg-name="FASHIONPLUS (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fashionplus.png" group-title="日本",FASHIONPLUS (FAST)
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 tvg-name="アニマックス FREE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_kids.png" group-title="日本",アニマックス FREE (FAST)
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 tvg-name="丸ごと北海道 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_hokkaido.png" group-title="日本",丸ごと北海道 (FAST)
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 tvg-name="エンタメ・アジア (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_asdrm.png" group-title="日本",エンタメ・アジア (FAST)
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 tvg-name="丸ごと九州 (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_news1.png" group-title="日本",丸ごと九州 (FAST)
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 tvg-name="GOLF LIFE (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/golf_life.png" group-title="日本",GOLF LIFE (FAST)
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+#EXTINF:-1 tvg-name="Bloomberg TV+" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/bloomberg_tv.png" group-title="日本",Bloomberg TV+
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01601-bloomberg-bloombergplus-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="that’s 80s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_80s.png" group-title="日本",that’s 80s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="日本",TOP BARÇA
+https://cdn-apne1.tsv2.amagi.tv/linear/amg17560-fcbarcelona-fcbenglishcmag-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="QVC" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/qvc.png" group-title="日本",QVC
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+#EXTINF:-1 tvg-name="that’s Rock" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_rock.png" group-title="日本",that’s Rock
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="that’s 90s00s" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/thats_90s00s.png" group-title="日本",that’s 90s00s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="NewsWorld" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/newsworld.png" group-title="日本",NewsWorld
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="日テレNEWSセレクト" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/rch_101.png" group-title="日本",日テレNEWSセレクト
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 tvg-name="名探偵コナンチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/conan/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",名探偵コナンチャンネル
+https://linear-abematv.akamaized.net/preview/channel/conan/playlist.m3u8
+#EXTINF:-1 tvg-name="ファミリーアニメ" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/family-anime-1/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ファミリーアニメ
+https://linear-abematv.akamaized.net/preview/channel/family-anime-1/playlist.m3u8
+#EXTINF:-1 tvg-name="韓国ラブロマンス" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/asia-loveromance/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",韓国ラブロマンス
+https://linear-abematv.akamaized.net/preview/channel/asia-loveromance/playlist.m3u8
+#EXTINF:-1 tvg-name="韓国なつかしドラマ" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/asia-drama-4/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",韓国なつかしドラマ
+https://linear-abematv.akamaized.net/preview/channel/asia-drama-4/playlist.m3u8
+#EXTINF:-1 tvg-name="ドラえもんチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ドラえもんチャンネル
+https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8
+#EXTINF:-1 tvg-name="格闘チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",格闘チャンネル
+https://linear-abematv.akamaized.net/preview/channel/fighting-sports/playlist.m3u8
+#EXTINF:-1 tvg-name="なつかしアニメ00's" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/00s-anime-1/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",なつかしアニメ00's
+https://linear-abematv.akamaized.net/preview/channel/00s-anime-1/playlist.m3u8
+#EXTINF:-1 tvg-name="異世界・ファンタジーアニメ2チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/isekai-anime-2/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",異世界・ファンタジーアニメ2チャンネル
+https://linear-abematv.akamaized.net/preview/channel/isekai-anime-2/playlist.m3u8
+#EXTINF:-1 tvg-name="クレヨンしんちゃんチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shinchan/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",クレヨンしんちゃんチャンネル
+https://linear-abematv.akamaized.net/preview/channel/shinchan/playlist.m3u8
+#EXTINF:-1 tvg-name="アニメLIVEチャンネル2" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/anime-live2/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",アニメLIVEチャンネル2
+https://linear-abematv.akamaized.net/preview/channel/anime-live2/playlist.m3u8
+#EXTINF:-1 tvg-name="あたしンちチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/atashinchi/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",あたしンちチャンネル
+https://linear-abematv.akamaized.net/preview/channel/atashinchi/playlist.m3u8
+#EXTINF:-1 tvg-name="MOTOR SPORTチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/motor-sport/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",MOTOR SPORTチャンネル
+https://linear-abematv.akamaized.net/preview/channel/motor-sport/playlist.m3u8
+#EXTINF:-1 tvg-name="ONE PIECEチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/onepiece/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ONE PIECEチャンネル
+https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8
+#EXTINF:-1 tvg-name="釣りチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/fishing/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",釣りチャンネル
+https://linear-abematv.akamaized.net/preview/channel/fishing/playlist.m3u8
+#EXTINF:-1 tvg-name="HIPHOPチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/hiphop/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",HIPHOPチャンネル
+https://linear-abematv.akamaized.net/preview/channel/hiphop/playlist.m3u8
+#EXTINF:-1 tvg-name="ポーカーチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/poker/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ポーカーチャンネル
+https://linear-abematv.akamaized.net/preview/channel/poker/playlist.m3u8
+#EXTINF:-1 tvg-name="国内ドラマチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/drama-4/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",国内ドラマチャンネル
+https://linear-abematv.akamaized.net/preview/channel/drama-4/playlist.m3u8
+#EXTINF:-1 tvg-name="将棋チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shogi/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",将棋チャンネル
+https://linear-abematv.akamaized.net/preview/channel/shogi/playlist.m3u8
+#EXTINF:-1 tvg-name="韓国ドラマチャンネル2" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/asia-drama-2/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",韓国ドラマチャンネル2
+https://linear-abematv.akamaized.net/preview/channel/asia-drama-2/playlist.m3u8
+#EXTINF:-1 tvg-name="海外ドラマ映画チャンネル2" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/drama-5/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",海外ドラマ映画チャンネル2
+https://linear-abematv.akamaized.net/preview/channel/drama-5/playlist.m3u8
+#EXTINF:-1 tvg-name="BOATRACEチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/boatrace/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",BOATRACEチャンネル
+https://linear-abematv.akamaized.net/preview/channel/boatrace/playlist.m3u8
+#EXTINF:-1 tvg-name="なつかしアニメ80's" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/80s-anime-1/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",なつかしアニメ80's
+https://linear-abematv.akamaized.net/preview/channel/80s-anime-1/playlist.m3u8
+#EXTINF:-1 tvg-name="麻雀チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",麻雀チャンネル
+https://linear-abematv.akamaized.net/preview/channel/mahjong/playlist.m3u8
+#EXTINF:-1 tvg-name="ちびまる子ちゃんチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/chibimaruko/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ちびまる子ちゃんチャンネル
+https://linear-abematv.akamaized.net/preview/channel/chibimaruko/playlist.m3u8
+#EXTINF:-1 tvg-name="韓国ドラマチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/asia-drama/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",韓国ドラマチャンネル
+https://linear-abematv.akamaized.net/preview/channel/asia-drama/playlist.m3u8
+#EXTINF:-1 tvg-name="深夜アニメチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/late-night-anime/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",深夜アニメチャンネル
+https://linear-abematv.akamaized.net/preview/channel/late-night-anime/playlist.m3u8
+#EXTINF:-1 tvg-name="アニメLIVEチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/anime-live/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",アニメLIVEチャンネル
+https://linear-abematv.akamaized.net/preview/channel/anime-live/playlist.m3u8
+#EXTINF:-1 tvg-name="ファミリーアニメ3チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/family-anime-3/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",ファミリーアニメ3チャンネル
+https://linear-abematv.akamaized.net/preview/channel/family-anime-3/playlist.m3u8
+#EXTINF:-1 tvg-name="異世界・ファンタジーアニメ5チャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/isekai-anime-5/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",異世界・ファンタジーアニメ5チャンネル
+https://linear-abematv.akamaized.net/preview/channel/isekai-anime-5/playlist.m3u8
+#EXTINF:-1 tvg-name="アニメLIVEチャンネル3" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/anime-live3/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",アニメLIVEチャンネル3
+https://linear-abematv.akamaized.net/preview/channel/anime-live3/playlist.m3u8
 #EXTINF:-1 tvg-name="Arirang TV Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="韩国",Arirang TV Korea
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Chosun" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="韩国",TV Chosun
