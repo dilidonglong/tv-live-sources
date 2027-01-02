@@ -415,6 +415,8 @@ https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Anand TV (United Kingdom)" tvg-logo="https://i.imgur.com/5VOPFzs.png" group-title="英国",Anand TV (United Kingdom)
 https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8
+#EXTINF:-1 tvg-name="CBBC HD" tvg-logo="https://i.imgur.com/tk8G4CU.png" group-title="英国",CBBC HD
+http://41.180.140.146:4202/bysid/6972
 #EXTINF:-1 tvg-name="Vantage Music UK" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="英国",Vantage Music UK
 https://cdn-non-eu.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-name="BBC Four" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="英国",BBC Four
@@ -439,6 +441,8 @@ https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-name="TV Asahi" tvg-logo="https://i.imgur.com/YCqB5Kj.png" group-title="日本",TV Asahi
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
+#EXTINF:-1 tvg-name="NHK World-Japan HD" group-title="日本",NHK World-Japan HD
+https://nhk.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-name="日テレNEWS" tvg-logo="https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png" group-title="日本",日テレNEWS
 https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
 #EXTINF:-1 tvg-name="東海ロキポ (FAST)" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/fastch_v2_tokai.png" group-title="日本",東海ロキポ (FAST)
@@ -551,6 +555,8 @@ https://linear-abematv.akamaized.net/preview/channel/k-world/playlist.m3u8
 https://linear-abematv.akamaized.net/preview/channel/onepiece/playlist.m3u8
 #EXTINF:-1 tvg-name="異世界・ファンタジーアニメチャンネル" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/isekai-anime/logo.png?height=48&quality=30&version=20200413&width=128" group-title="日本",異世界・ファンタジーアニメチャンネル
 https://linear-abematv.akamaized.net/preview/channel/isekai-anime/playlist.m3u8
+#EXTINF:-1 tvg-name="NHK総合 東京" group-title="日本",NHK総合 東京
+http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 #EXTINF:-1 tvg-name="Arirang TV Korea" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="韩国",Arirang TV Korea
 https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Chosun" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="韩国",TV Chosun
@@ -691,6 +697,8 @@ https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 #EXTINF:-1 tvg-name="meWATCH LIVE 1" tvg-logo="https://i.imgur.com/ppxUDxB.png" group-title="中文国际",meWATCH LIVE 1
 https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-name="Discovery Channel Southeast Asia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="中文国际",Discovery Channel Southeast Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-name="CCTV-3" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="中文国际",CCTV-3
 http://63.141.239.226:81/live/cctv3md.m3u8?tm=1798898111&key=d39726d66f560a4721a32b0d213d80e6
 #EXTINF:-1 tvg-name="Channel U" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mediacorp_Channel_U_2023.svg/960px-Mediacorp_Channel_U_2023.svg.png" group-title="中文国际",Channel U
@@ -715,6 +723,8 @@ http://69.197.181.106:82/live/gfjs.m3u8?jsbt=1798898112&jsbk=c23027c8d2e16979c12
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="中文国际",Love Nature
 https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/66df8a29b25d2b0008fc5fe0/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjE4MWEyNGM2LWFkMjItNGYwOS04MWZjLWQyY2U5NzU1MjEyNSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJlZDAxMjE2OC0wNjViLTExZjItOTAzZS1hZThjMWIwZmViZDIiLCJjbGllbnRJUCI6IjE4NS4yMzYuMjAwLjE3MiIsImNpdHkiOiJMb3MgQW5nZWxlcyIsInBvc3RhbENvZGUiOiI5MDAxMSIsImNvdW50cnkiOiJVUyIsImRtYSI6ODAzLCJhY3RpdmVSZWdpb24iOiJVUyIsImRldmljZUxhdCI6MzQuMDA5OTk4MzIxNTMzMiwiZGV2aWNlTG9uIjotMTE4LjI2MDAwMjEzNjIzMDQ3LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiODhmZTFhNTEtNGZmNC00Mzk3LTliZDMtYzg4ODNiMzJhYzc0IiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvTG9zX0FuZ2VsZXMiLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7ImFkTG9hZCI6eyJjb2hvcnQiOiIifSwibXVsdGlBdWRpbyI6eyJlbmFibGVkIjp0cnVlfSwibXVsdGlQb2RBZHMiOnsiY29ob3J0IjoiIiwiZW5hYmxlZCI6dHJ1ZX0sInNlYXJjaEFQSSI6eyJxdWVyeVZlcnNpb24iOiJoeWJyaWQifSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6Ijg4ZmUxYTUxLTRmZjQtNDM5Ny05YmQzLWM4ODgzYjMyYWM3NCIsImZ3VmNJRDJDb3BwYSI6Ijg4ZmUxYTUxLTRmZjQtNDM5Ny05YmQzLWM4ODgzYjMyYWM3NCIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiODhmZTFhNTEtNGZmNC00Mzk3LTliZDMtYzg4ODNiMzJhYzc0IiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiIiwiX2Z3XzNQX1VJRCI6IiIsImZtc19ydWxlaWQiOiIxMDAwMCwxMDAwOSJ9fSwic2Vzc2lvblN0YXJ0VGltZSI6MTc5ODg2MDIyODk5NywiaXNzIjoiYm9vdC5wbHV0by50diIsInN1YiI6InByaTp2MTpwbHV0bzpkZXZpY2VzOlVTOk9EaG1aVEZoTlRFdE5HWm1OQzAwTXprM0xUbGlaRE10WXpnNE9ETmlNekpoWXpjMCIsImF1ZCI6IioucGx1dG8udHYiLCJleHAiOjE3OTg5NDY2MjksImlhdCI6MTc5ODg2MDIyOSwianRpIjoiM2M5YjhmYWItMDI5ZS00YTY5LTk0YjAtNzdiNWE4MjExMWI1In0.aiAkVI_g2ao1aIrFFA6Ra6Tx1EBk2pgEFtMGMtgbyFk&includeExtendedEvents=true
+#EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="中文国际",BRTV Kaku Childrens Channel
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-name="CCTV-14 HD" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="中文国际",CCTV-14 HD
 http://107.150.50.82:81/live/cctv14.m3u8?tm=1798898112&key=4101396f2c9cdefe66064fa005a146a7
 #EXTINF:-1 tvg-name="CCTV-Storm Music" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="中文国际",CCTV-Storm Music
@@ -747,10 +757,6 @@ http://74.91.26.218:81/live/cctv12md.m3u8?tm=1798898112&key=3d736e4101cd406d3175
 http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
 #EXTINF:-1 tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="中文国际",CCTV-Nostalgia Theater
 http://74.91.16.250:82/live/hjjc.m3u8?jsbt=1798898112&jsbk=7cdd6fc3fcb83ab8f3b687427e510366
-#EXTINF:-1 tvg-name="CGTN Global Biz" tvg-logo="https://i.imgur.com/qBmomnF.png" group-title="中文国际",CGTN Global Biz
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="中文国际",CCTV-2
-http://192.187.115.106:81/live/cctv2md.m3u8?tm=1798898111&key=11c2544e64e044e05f3d25ed6795bcba
 #EXTINF:-1 tvg-name="CNA" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ChannelAsia.png" group-title="国际新闻",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 #EXTINF:-1 tvg-name="Arirang" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ArirangTV.png" group-title="国际新闻",Arirang
